@@ -1,0 +1,57 @@
+metadata:
+  class: Agent
+  label: Niccolò Franco
+  description:
+  aliases:
+  base_name: Niccolò Franco
+  filename: Niccolò Franco.md
+  id: FT6sXinVSifo
+  n_id: 277348455863147952849
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q706230
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hFptAP5NQDkL
+      label: (Procaccioli and Romano 1999)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+      label: (Pignatti 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
+      label: human
+  gender:
+    - male
+  work_location:
+  member_of:
+    - pseudonym: Cloanto
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Ny5vqWe6MTvS
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
+          label: Italian Academies Database
+      label: Accademia degli Argonauti di Casale Monferrato
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
+      label: poet
+  related_to:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UzEyumEQp7s2
+        label: rival
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+          label: (Pignatti 1999)
+      label: Pietro Aretino
+  notable_work:
+  interested_in:
+  catalog_identifier:
+    - source:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
+        label: Italian Academies Database
+      value: 9113
+  present_in_work:
+assets:
+  image: https://upload.wikimedia.org/wikipedia/commons/e/ef/Niccol%C3%B2_Franco.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/FT6sXinVSifo.json
+content:
+  markdown_content: ""

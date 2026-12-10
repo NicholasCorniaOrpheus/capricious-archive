@@ -1,0 +1,42 @@
+metadata:
+  class: Book
+  base_name: De institutione feminae christianae
+  filename: De institutione feminae christianae.md
+  label: De institutione feminae christianae
+  id: 4ZncTgXszHo4
+  n_id: 52778136172306998746
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FoqX9WfTveaZ
+      label: treatise
+  identifier:
+    - http://www.wikidata.org/entity/Q16909787
+  title:
+  inception:
+  has_version:
+    -
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NiPUQbKtZaGA
+      label: Juan Luis Vives
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jSo2wG8h9SDa
+      label: querelle des femmes
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SMFQcXyDSyZN
+      label: pedagogy
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KAkMZBpLwrNE
+      label: Latin
+assets:
+  iiif: []
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/4ZncTgXszHo4.json
+content:
+  markdown_content: ""

@@ -14,6 +14,8 @@ statements:
   described_by_source:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/M7sSqHyAjQkb
       label: (Testa 2020)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PtUvVs5svxr5
+      label: (Gianfrancesco 2010)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
@@ -21,6 +23,8 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8UjQ7UabobgD
       label: male
   work_location:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/noxgdEZ8TnkL
+      label: Napoli
   member_of:
   occupation:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6JKjMpUiERee
@@ -28,6 +32,14 @@ statements:
   related_to:
   notable_work:
   interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cJ4AZvHTtb9D
+      label: science
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YhKrNQitoXh8
+      label: art of memory
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PwPxjrNdJkHp
+      label: cryptography
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WWA58LRMXKiq
+      label: philosophy
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mXh2Rsv82eCY
       reference:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/M7sSqHyAjQkb
@@ -35,7 +47,7 @@ statements:
       label: astrology
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 16280
   present_in_work:
@@ -45,4 +57,4 @@ assets:
   bibtex: ""
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Z82T9imudX3e.json
 content:
-  markdown_content: ""
+  markdown_content: According to [(Gianfrancesco 2010)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PtUvVs5svxr5), Della Porta claimed the invention of the [telescope](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PN6SZtn33hrf) stating that [Galileo Galilei](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BQGz5xntAdzr) based his invention from his ninth book _De refractione Optices_.

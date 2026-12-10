@@ -3,6 +3,7 @@ metadata:
   label: Ohimè la bella fera
   description:
   aliases:
+    - Lasso la bella fera
   base_name: Ohimè la bella fera
   filename: Ohimè la bella fera.md
   id: 6iomzNSxBBEd
@@ -17,7 +18,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/a2jfxQLFAvZt
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8DHp6Ep9JgBU
       label: Luigi Alamanni
   part_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AXVikvXrHX9B
@@ -34,7 +35,7 @@ statements:
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
   depicts:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NRGRu3F3dpBh

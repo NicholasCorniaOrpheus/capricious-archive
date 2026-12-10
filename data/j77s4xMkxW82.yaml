@@ -1,0 +1,56 @@
+metadata:
+  class: Book
+  base_name: Le satire et altre rime piacevoli del signor Ercole Bentivoglio
+  filename: Le satire et altre rime piacevoli del signor Ercole Bentivoglio.md
+  label: Le satire et altre rime piacevoli del signor Ercole Bentivoglio
+  id: j77s4xMkxW82
+  n_id: 847919285384203444185
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE005340
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+      label: (Pignatti 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2jTZtcMb8cpv
+      label: poetry collection
+  title:
+    - Le satire et altre rime piacevoli del signor Hercole Bentiuoglio
+  inception:
+    - value: 1546
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE005340
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publication_date: 1546
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4FVNQkPWfK4J
+        label: Gabriele Giolito de' Ferrari
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Wpj8YXUhrGzJ
+      label: Ercole Bentivoglio
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iWMn6FHJ2W74
+      label: satire
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2zJ3QRUFy4nX
+      label: humorous poetry
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j8F7sYkZ7VeG
+      label: fun
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  iiif: []
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/j77s4xMkxW82.json
+content:
+  markdown_content: ""

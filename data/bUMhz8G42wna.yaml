@@ -1,0 +1,64 @@
+metadata:
+  class: NotatedMusic
+  label: Le Parangon des chansons Second livre
+  description:
+  aliases:
+  base_name: Le Parangon des chansons Second livre
+  filename: Le Parangon des chansons Second livre.md
+  id: bUMhz8G42wna
+  n_id: 690522696291054554804
+statements:
+  identifier:
+    - https://mdz-nbn-resolving.de/details:bsb00072028
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FBOOK%2FNV50560010
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BcgEqSDqJaZX
+      label: choirbook
+  title:
+    - " Le Parangon des chansons. Second livre contenant. xxxi. chansons nouuelle au singulier prouffit: et delectation des Musiciens."
+  inception:
+    - value: 1538
+  has_version:
+    - permalink: https://mdz-nbn-resolving.de/details:bsb00072028
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FzS4CPzkMkJY
+          label: Lyon
+      publication_date: 1538
+      external_source: https://www.digitale-sammlungen.de/en/view/bsb00072028
+      IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00072028/manifest
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
+        label: Munich Digitization Center
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7n4XrzRnB5Yk
+      label: Francesco Layolle
+  subject:
+  has_part:
+  instrumentation:
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZBrLJpP5FjjZ
+      label: bassus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i2Vc3fuEVrm5
+      label: tenor
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SQnmLDT4awGE
+      label: altus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGKBYyihrFYQ
+      label: cantus
+  based_on:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/notated_music.png
+  iiif:
+    - https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00072028/manifest
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/bUMhz8G42wna.json
+content:
+  markdown_content: ""

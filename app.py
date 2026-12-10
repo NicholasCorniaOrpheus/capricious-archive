@@ -58,8 +58,10 @@ with st.sidebar:
     st.title("📜 Capricious Archive")
     models = {"Haiku 4.5 — cheap drafts": llm.CHEAP, "Sonnet 5.5 — polish": llm.STRONG}
     model = models[st.radio("Model", list(models))]
-    n_poems = st.slider("Exemplar poems retrieved", 2, 10, 6)
-    max_tokens = st.slider("Max output tokens", 300, 3000, 1200, 100)
+    n_poems = st.slider("Exemplar poems retrieved", min_value=2, max_value=10, value=6)
+    max_tokens = st.slider(
+        "Max output tokens", min_value=300, max_value=8000, value=3000, step=100
+    )
     show_ctx = st.toggle("Show retrieved context", True)
     s = idx.stats()
     st.caption(f"{s['entities']} entities · {s['poems']} poems indexed")
@@ -78,12 +80,18 @@ with st.sidebar:
 st.session_state.setdefault("msgs", [])
 for m in st.session_state.msgs:
     with st.chat_message(m["role"]):
-        st.markdown(m["content"])
-        if m.get("meta") and show_ctx:
+        st.markdown(m["content"] or "*(empty answer)*")
+        meta = m.get("meta")
+        if meta and (not m["content"].strip() or meta.get("stop") != "end_turn"):
+            st.warning(
+                f"stop_reason={meta.get('stop')} · blocks={meta.get('blocks')} "
+                f"· output tokens={meta.get('out_tokens')}"
+            )
+        if meta and show_ctx:
             with st.expander(
-                f"Retrieved: {', '.join(m['meta']['terms'])}  ·  ~${m['meta']['cost']:.4f}"
+                f"Retrieved: {', '.join(meta['terms'])}  ·  ~${meta['cost']:.4f}"
             ):
-                st.text(m["meta"]["context"])
+                st.text(meta["context"])
 
 if q := st.chat_input(
     "e.g. A madrigal in hendecasyllables on a lover abandoned, with eye and light imagery"
@@ -101,6 +109,10 @@ if q := st.chat_input(
                     for m in st.session_state.msgs[:-1]
                 ][-6:]
                 r = llm.run_request(idx, profile, q, hist, model, max_tokens, n_poems)
+                if not r["text"].strip() or r["stop"] != "end_turn":
+                    st.warning(
+                        f"stop_reason={r['stop']} · blocks={r['blocks']} · output tokens={r['out_tokens']}"
+                    )
             led["spent"] += r["cost"]
             st.markdown(r["text"])
             st.session_state.msgs.append(

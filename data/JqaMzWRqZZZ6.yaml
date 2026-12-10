@@ -1,0 +1,89 @@
+metadata:
+  class: PoeticWork
+  label: Morabito, che sei di vita sciolto
+  description:
+  aliases:
+  base_name: Morabito, che sei di vita sciolto
+  filename: Morabito, che sei di vita sciolto.md
+  id: JqaMzWRqZZZ6
+  n_id: 347395439252617160245
+statements:
+  identifier:
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cgc6L4BKvLKt
+      label: (Bagni 2020)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
+      label: poem
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QebcawKVJxyt
+      label: Antonio Alfano
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CgtXMynJGovX
+        label: dedicatee
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eDE6AMQEMfzL
+      label: Pietro Morabito
+  part_of:
+    - pages: 11
+      section: In Morte di M. Pietro Morabito Musico Messinese.
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/L8ExepDu7q6Y
+      label: Rime della Accademia de gli Accesi di Palermo
+  based_on:
+  derivative_work:
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bz2ZiUr2xdwm
+      label: elegy
+  poetic_type:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
+      label: sonnet
+  metre:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
+      label: hendecasyllable
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eDE6AMQEMfzL
+      label: Pietro Morabito
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P9akbwF852t3
+      label: singing
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh
+      label: ingenuity
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/he75W4YL8aFz
+      label: sigh
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VFabTiMFEU5U
+      label: weeping
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TzfWYLgX7sPP
+      label: myrtle
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UBE75mDERAFY
+      label: rose
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+  text:
+    - |-
+      MORABITO, che sei di vita sciolto
+      D' illustri penne, e statue d' oro degno
+      Usono i dolci accenti ov' è il tuo ingegno:
+      Ohimè che'l veggio in altra parte volto.
+
+      (Lasso) se'l caso rio m'affligge molto
+      Quest'aria il sa, che già ne mostra segno
+      De' miei sospiri, e sallo oggi il mio Regno,
+      E questi lumi ond'io ti bagno il volto.
+
+      Dapoi che la tua man ch'or fredda t'ergo
+      Con questa cetra, che ti giace a lato
+      Mille cori (col suon) dava al mio Albergo
+
+      In cambio di quel duono alto, e pregiato
+      Ora con larga man tutto t'aspergo
+      Di Mirti, e Rose, e del mio fior, amato.
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
+  local_asset_path: ./assets/poems/morabito,_che_sei_di_vita_sciolto
+  jpg:
+    - 001.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/JqaMzWRqZZZ6.json
+content:
+  markdown_content: ""

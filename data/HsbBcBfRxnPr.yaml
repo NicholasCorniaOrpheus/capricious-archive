@@ -1,0 +1,52 @@
+metadata:
+  class: MusicComposition
+  label: Già in ogni parte gli animanti lassi (Cimello)
+  description:
+  aliases:
+  base_name: Già in ogni parte gli animanti lassi (Cimello)
+  filename: Già in ogni parte gli animanti lassi (Cimello).md
+  id: HsbBcBfRxnPr
+  n_id: 327488799541669703544
+statements:
+  identifier:
+    - https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/WORK/111640000010101_000000063100C
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KXJH8TbUTZHm
+      label: madrigal
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
+        label: poet
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3tBDveUQba76
+      label: Ludovico Ariosto
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/98tGU4ZvrVPh
+      label: Giovanni Tommaso Cimello
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6ukeBUxuNRS
+      label: Di Giovanni Tommaso Cimello Libro Primo de Canti a quattro voci
+  instrumentation:
+  based_on:
+  derivative_work:
+  text:
+  language:
+  subject:
+  poetic_type:
+  depicts:
+  metre:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/music_composition.png
+  local_asset_path: ./assets/music_compositions/cimello-già_in_ogni_parte_gli_animanti_lassi
+  jpg:
+    - a_001.jpg
+    - b_001.jpg
+    - c_001.jpg
+    - t_001.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/HsbBcBfRxnPr.json
+content:
+  markdown_content: ""

@@ -11,6 +11,10 @@ statements:
   described_by_source:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VQNC7fJmPEqj
       label: (Bolzoni and Girotto 2013)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d9pgcDgcFKzn
+      label: (Vianello 2009)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k
+      label: (Masi 1999)
   instance_of:
   title:
     - I marmi del Doni, academico peregrino
@@ -27,7 +31,7 @@ statements:
         label: Francesco Marcolini
       external_source: https://www.digitale-sammlungen.de/en/view/bsb10163838
       holding_institution:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/T648K9QCGaj9
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
         label: Munich Digitization Center
       IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10163838/manifest
   contributor:
@@ -36,13 +40,21 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bCNHbMSK5pg2
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH
       label: Anton Francesco Doni
   subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YkLpQdSon2Ra
+      label: printing
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3FmSxcCP5CUS
+      label: dialogue
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7oCzU3jd2dSu
+      label: academia fictiva
   based_on:
   catalog_identifier:
   has_part:
   depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj
+      label: Accademia dei Pellegrini
 assets:
   iiif:
     - https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10163838/manifest
@@ -50,4 +62,7 @@ assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/V8Ty7arMCNQB.json
 content:
-  markdown_content: ""
+  markdown_content: |-
+    According to [(Vianello 2009)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d9pgcDgcFKzn), Doni praises the invention of printing press in _Ragionamento in lode della stampa_.
+
+    According to [(Masi 1999)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k), the dialogue _Accademici Fiorentini e Pregrini_ in the second part of the book is one of the most important sources describing this fictional academy.

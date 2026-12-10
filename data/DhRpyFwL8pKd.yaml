@@ -1,0 +1,67 @@
+metadata:
+  class: Book
+  label: Zodiacus vitae Marcelli Palingenii Stellati
+  description:
+  aliases:
+  base_name: Zodiacus vitae Marcelli Palingenii Stellati
+  filename: Zodiacus vitae Marcelli Palingenii Stellati.md
+  id: DhRpyFwL8pKd
+  n_id: 241265516113787445698
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE063800
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Ro3yAujdsQgf
+      label: (Villari 2023)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2jTZtcMb8cpv
+      label: poetry collection
+  title:
+    - Zodiacus vitae pulcherrimum opus atque vtilissimum, Marcelli Palingenii Stellati poetae ad illustrissimum Ferrariae ducem Herculem secundum, foeliciter incipit
+  inception:
+    - value: 1535
+  has_version:
+    - place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publication_date: c. 1535
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE063800
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mj2K9b6iwR6N
+        label: Bernardino Vitali
+      external_source: https://archive.org/details/guicciardini-23-2-13
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GQ2cDPWxBAg5
+        label: Internet Archive
+      IIIF_manifest: https://iiif.archive.org/iiif/guicciardini-23-2-13/manifest.json
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CgtXMynJGovX
+        label: dedicatee
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ia79e4bVjUNr
+      label: Ercole II d'Este
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/f2wfQvoGtJZa
+      label: Marcello Palingenio Stellato
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mXh2Rsv82eCY
+      label: astrology
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CgtNVBaMjY9V
+      label: zodiac
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KAkMZBpLwrNE
+      label: Latin
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif:
+    - https://iiif.archive.org/iiif/guicciardini-23-2-13/manifest.json
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/DhRpyFwL8pKd.json
+content:
+  markdown_content: ""

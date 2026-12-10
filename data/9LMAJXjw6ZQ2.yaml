@@ -1,0 +1,60 @@
+metadata:
+  class: Book
+  label: Morgante Maggiore di Luigi Pulci, nuovamente stampato, et corretto per m. Lodovico Domenichi
+  description:
+  aliases:
+    - Morgante
+  base_name: Morgante Maggiore di Luigi Pulci, nuovamente stampato, et corretto per m. Lodovico Domenichi
+  filename: Morgante Maggiore di Luigi Pulci, nuovamente stampato, et corretto per m. Lodovico Domenichi.md
+  id: 9LMAJXjw6ZQ2
+  n_id: 151089500726119390368
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE069271
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+      label: (Gigliucci 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jyhTvZZ4D7Fy
+      label: epic poem
+  title:
+    - Morgante Maggiore di Luigi Pulci, nuouamente stampato, et corretto per m. Lodouico Domenichi. Con la dichiaratione de i vocaboli, & luoghi difficili. Insieme con gli argomenti & le figure accomodate ..
+  inception:
+    - value: 1478
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE069271
+      publication_date: 1545
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Gzqem5g838fp
+        label: Girolamo Scotto
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
+        label: editor
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fXijNpAr5BvS
+      label: Lodovico Domenichi
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RmKkMEYmfcHP
+      label: Luigi Pulci
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Z6udgtgZac9G
+      label: chivalry
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/9LMAJXjw6ZQ2.json
+content:
+  markdown_content: ""

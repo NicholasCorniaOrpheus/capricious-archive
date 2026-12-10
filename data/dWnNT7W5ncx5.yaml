@@ -33,7 +33,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dR7sSTMz4jjt
       label: despair
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/o3hHdDx7u4u2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
       label: sonnet
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
@@ -60,12 +60,12 @@ statements:
       Doglia, e sospir, di cui sempre ragiono.
 
       Nemiche fere in loro empie e rapaci
-      S’annidan solo; e nel mio seno alberga
+      S'annidan solo; e nel mio seno alberga
       Idra fera, & Arpia, che'l cor divora.
 
       Godon pur questi le superne faci,
       Qualhor vil nebbia almo seren disperga:
-      Ma non veggio io il mio Sol, che l’alma adora.
+      Mai non veggio io il mio Sol, che l’alma adora.
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
   local_asset_path: ./assets/poems/alti_son_questi_monti,_et_alti_sono

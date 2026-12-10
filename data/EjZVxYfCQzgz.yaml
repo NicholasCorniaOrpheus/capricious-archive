@@ -1,0 +1,21 @@
+metadata:
+  class: BibliographicResource
+  aliases:
+    - baldiTarocchiDiBoiardo2008
+  base_name: (Baldi 2008)
+  filename: (Baldi 2008).md
+  label: (Baldi 2008)
+  id: EjZVxYfCQzgz
+  n_id: 262674175829835559742
+statements:
+  part_of:
+  citation:
+    - "Baldi, Caterina. 2008. ‘I Tarocchi Di Boiardo Nella Cultura Rinascimentale’. ACME: Annali Della Facoltà Di Lettere e Filosofia Dell’Università Degli Studi Di Milano 61 (3): 77–108."
+  isbn:
+assets:
+  bibtex: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/bibtex/baldiTarocchiDiBoiardo2008.bib
+  iiif:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/EjZVxYfCQzgz.json
+content:
+  markdown_content: ""

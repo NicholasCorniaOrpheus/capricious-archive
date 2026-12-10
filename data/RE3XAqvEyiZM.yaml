@@ -22,11 +22,13 @@ statements:
   member_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NHx6kTUABgvu
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
           label: Italian Academies Database
       label: Accademia Veniera
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d7GAFF5Z8c9T
+      label: polygraph
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
       label: poet
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
       label: editor
@@ -35,7 +37,7 @@ statements:
   interested_in:
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 16104
 assets:

@@ -12,6 +12,8 @@ statements:
   identifier:
     - http://www.wikidata.org/entity/Q1429148
   described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QCDD85MFyXru
+      label: (Yates 2010)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kDzd8qozXwHz
       label: form of creative work

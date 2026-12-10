@@ -1,0 +1,64 @@
+metadata:
+  class: Book
+  label: Hypnerotomachia Poliphili
+  description:
+  aliases:
+  base_name: Hypnerotomachia Poliphili
+  filename: Hypnerotomachia Poliphili.md
+  id: fxff6VVcVPuG
+  n_id: 783317231674621835162
+statements:
+  identifier:
+    - http://catalogue.bnf.fr/ark:/12148/cb30260288r
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hnvKnHT6Re4X
+      label: (Robinson 2003)
+  instance_of:
+  title:
+    - Hypnerotomachia Poliphili
+  inception:
+    - value: 1499
+  has_version:
+    - holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SAbJgKrWpRYN
+        label: Embassy of the Free Mind
+    - permalink: http://catalogue.bnf.fr/ark:/12148/cb30260288r
+      external_source: https://gallica.bnf.fr/ark:/12148/bpt6k853750j
+      publication_date: 1499
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3ErfQUUd3DzH
+        label: Bibliothèque nationale de France
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      IIIF_manifest: https://gallica.bnf.fr/iiif/ark:/12148/bpt6k853750j/manifest.json
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RFTxATbd46Py
+      label: Francesco Colonna
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8Y6NAvRmdtq6
+      label: alchemy
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bxtQcQpdXsKm
+      label: hermeticism
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YhKrNQitoXh8
+      label: art of memory
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SWcRtJL3j4dn
+      label: macaronic language
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KAkMZBpLwrNE
+      label: Latin
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif:
+    - https://gallica.bnf.fr/iiif/ark:/12148/bpt6k853750j/manifest.json
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/fxff6VVcVPuG.json
+content:
+  markdown_content: ""

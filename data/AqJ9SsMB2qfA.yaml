@@ -1,0 +1,77 @@
+metadata:
+  class: Book
+  label: Dell'imprese di Scipione Bargagli gentil'huomo senese
+  description:
+  aliases:
+  base_name: Dell'imprese di Scipione Bargagli gentil'huomo senese
+  filename: Dell'imprese di Scipione Bargagli gentil'huomo senese.md
+  id: AqJ9SsMB2qfA
+  n_id: 182205217727795286911
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE004211
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QCDD85MFyXru
+      label: (Yates 2010)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FoqX9WfTveaZ
+      label: treatise
+  title:
+    - "Dell'imprese di Scipion Bargagli gentil'huomo sanese. Alla prima parte, la seconda, e la terza nuouamente aggiunte: doue; doppo tutte l'opere cosi scritte a penna, come stampate, ch'egli potuto ha leggendo vedere di coloro, che della materia dell'imprese hanno parlato; della vera natura di quelle si ragiona"
+  inception:
+    - value: 1578
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QCDD85MFyXru
+          label: (Yates 2010)
+  has_version:
+    - publication_date: 1594
+      external_source: https://books.google.it/books?id=Sp8gPV-8p8gC
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WYnzTvWeVJ4e
+        label: Francesco De Franceschi
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE004211
+    - publication_date: 1589
+      external_source: https://books.google.it/books?id=V4s2FyrG_yYC
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WYnzTvWeVJ4e
+        label: Francesco De Franceschi
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE004207
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cZUVbSop7dAE
+      label: Scipione Bargagli
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/L6aLzmbRvQqS
+      label: impresa
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jvXE4XLN7yQS
+      label: emblem book
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mhxiWoDeBKmm
+      label: academy
+  has_part:
+  based_on:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xtb9PGJyFnuB
+      label: Ragionamento di Luca Contile sopra la proprietà delle imprese con le particolari de gli Academici Affidati et con le interpretationi et croniche
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/AqJ9SsMB2qfA.json
+content:
+  markdown_content: |-
+    On p. 133 of the 1589 edition, Bargagli praises the Italian [academy](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mhxiWoDeBKmm) as a fundamental place for intellectual and cultural exchange.
+
+    Translated by [(Yates 2010)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QCDD85MFyXru), we can report some crucial passages:
+
+    _Oh academies, prolific mothers of all the best arts and sciences, the only true refuge of polite letters!_
+
+    \[...\]
+
+    _You alone can satisfy that naturally insatiable thirst for knowledge which every hour is growing stronger and stronger in the minds of men_

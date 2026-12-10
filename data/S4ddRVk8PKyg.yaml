@@ -1,0 +1,58 @@
+metadata:
+  class: MusicComposition
+  label: S'il Bembo, l'Aretino, il Molza, il Tasso (Veggio)
+  description:
+  aliases:
+  base_name: S'il Bembo, l'Aretino, il Molza, il Tasso (Veggio)
+  filename: S'il Bembo, l'Aretino, il Molza, il Tasso (Veggio).md
+  id: S4ddRVk8PKyg
+  n_id: 496211911198863142181
+statements:
+  identifier:
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FWORK%2F255370000010101_000000249000C
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KXJH8TbUTZHm
+      label: madrigal
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
+        label: poet
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZFebXWJmjjMc
+      label: Luigi Cassola
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SafLb6VBVZvB
+      label: Claudio Veggio
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/T7Bs3hbSsrh6
+      label: Il primo libro di madrigali a quattro voci di Claudio Veggio
+  instrumentation:
+  based_on:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RxCwL32a6WWM
+      label: S'il Bembo, l'Aretino, il Molza, il Tasso
+  derivative_work:
+  text:
+  language:
+  subject:
+  poetic_type:
+  depicts:
+  metre:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/music_composition.png
+  local_asset_path: ./assets/music_compositions/veggio-s'il_bembo,_l'aretino,_il_molza,_il_tasso
+  jpg:
+    - a_001.jpg
+    - a_002.jpg
+    - b_001.jpg
+    - b_002.jpg
+    - c_001.jpg
+    - c_002.jpg
+    - t_001.jpg
+    - t_002.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/S4ddRVk8PKyg.json
+content:
+  markdown_content: ""

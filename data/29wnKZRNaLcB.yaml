@@ -1,0 +1,24 @@
+metadata:
+  class: Concept
+  label: epistolary network
+  description:
+  aliases:
+    - correspondence network
+  base_name: epistolary network
+  filename: epistolary network.md
+  id: 29wnKZRNaLcB
+  n_id: 2875797997249794744
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q139377764
+  described_by_source:
+  instance_of:
+  subclass_of:
+  opposite_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/29wnKZRNaLcB.json
+content:
+  markdown_content: ""

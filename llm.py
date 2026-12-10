@@ -54,6 +54,14 @@ def cost(model, u):
     ) / 1e6
 
 
+def _model_kwargs(model):
+    """Sonnet 5.5 thinks by default and thinking eats max_tokens; 'between_tools' is its lowest setting.
+    Haiku 4.5 needs nothing (and may reject these parameters)."""
+    if model == STRONG:
+        return dict(thinking={"type": "between_tools"})
+    return {}
+
+
 def _text(resp):
     return "".join(b.text for b in resp.content if b.type == "text")
 
@@ -102,6 +110,7 @@ def run_request(
         max_tokens=max_tokens,
         system=system,
         messages=history + [{"role": "user", "content": user}],
+        **_model_kwargs(model),
     )
     out = dict(
         text=_text(r),
@@ -110,7 +119,17 @@ def run_request(
         ids=hits["ids"],
         cost=c1 + cost(model, r.usage),
         model=model,
+        stop=r.stop_reason,
+        blocks=[b.type for b in r.content],
+        out_tokens=r.usage.output_tokens,
     )
+
+    print(
+        f"[req] model={model} stop={r.stop_reason} blocks={[b.type for b in r.content]} "
+        f"out={r.usage.output_tokens} chars={len(out['text'])}",
+        flush=True,
+    )
+
     LOG.parent.mkdir(
         exist_ok=True
     )  # reproducibility log (ephemeral on Streamlit Cloud)
@@ -137,7 +156,7 @@ def build_profile(index, model=STRONG, max_chars=300_000):
             f"# {p['label']} | "
             + "; ".join(p["fields"].get("contributor", []))
             + "\n"
-            + p["text"][:1200]
+            + p["text"][:2000]
         )
         if used + len(chunk) > max_chars:
             break
@@ -156,6 +175,9 @@ def build_profile(index, model=STRONG, max_chars=300_000):
         "opening/closing moves (cite ~8 short verses); 6 anachronisms to avoid."
     )
     r = client().messages.create(
-        model=model, max_tokens=3500, messages=[{"role": "user", "content": prompt}]
+        model=model,
+        max_tokens=8000,
+        messages=[{"role": "user", "content": prompt}],
+        **_model_kwargs(model),
     )
     return _text(r), cost(model, r.usage)

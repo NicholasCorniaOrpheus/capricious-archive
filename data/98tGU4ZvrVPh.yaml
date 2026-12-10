@@ -1,0 +1,39 @@
+metadata:
+  class: Agent
+  aliases:
+    - Tomaso Cimello
+  base_name: Giovanni Tommaso Cimello
+  filename: Giovanni Tommaso Cimello.md
+  label: Giovanni Tommaso Cimello
+  id: 98tGU4ZvrVPh
+  n_id: 146942683261147788267
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q124636931
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
+      label: human
+  gender:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8UjQ7UabobgD
+      label: male
+  work_location:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/noxgdEZ8TnkL
+      label: Napoli
+  member_of:
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
+      label: poet
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+      label: composer
+  related_to:
+  notable_work:
+  interested_in:
+  catalog_identifier:
+  present_in_work:
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/98tGU4ZvrVPh.json
+content:
+  markdown_content: ""

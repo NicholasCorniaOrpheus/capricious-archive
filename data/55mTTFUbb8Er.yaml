@@ -6,6 +6,9 @@ metadata:
   id: 55mTTFUbb8Er
   n_id: 63269747600798008974
 statements:
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+      label: (Arriaga Flórez and Cerrato 2019)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
       label: poem
@@ -16,7 +19,7 @@ statements:
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4qz9ARSJbUuJ
       label: Laura Terracina
   part_of:
-    - section: Canto IV. Chi nemico è di donna in altro ha cura.
+    - section: Canto V. Chi nemico è di donna in altro ha cura.
       pages: 12
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MUzXCQRBaVpr
       label: Discorso sopra tutti li primi canti d'Orlando Furioso
@@ -32,7 +35,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
   depicts:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eRDr7cJZJS7b
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrgASAhkTTNe
       label: misogyny
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/9mn3vxiqWyus
       label: lightning

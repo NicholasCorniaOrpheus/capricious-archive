@@ -23,15 +23,15 @@ statements:
   part_of:
     - volume: 2
       pages: 7
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/L2LbwEDxTqeF
-      label: De le rime di diuersi nobili poeti toscani, raccolte da m. Dionigi Atanagi
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kM8rrhBTRWqS
+      label: De le rime di diversi nobili poeti toscani, raccolte da m. Dionigi Atanagi
   based_on:
   derivative_work:
   subject:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ndYmAKz88N5Q
       label: praise
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/o3hHdDx7u4u2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
       label: sonnet
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
@@ -56,7 +56,7 @@ statements:
       Me neve, & gel di bei desiri infiora;
 
       Onde non pur la scorza fredda, & bianca,
-      Ma prenda qualità a la parte interna,
+      Ma prenda qualità la parte interna,
       Di voi cortese Dea, perpetuo tempio:
 
       Gardir per lei questa altra inferma, & stanca

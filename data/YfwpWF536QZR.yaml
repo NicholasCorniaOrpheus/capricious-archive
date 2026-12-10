@@ -30,7 +30,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/99cprNhigxtK
       label: mythology
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/o3hHdDx7u4u2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
       label: sonnet
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
@@ -40,7 +40,7 @@ statements:
       label: Philomela
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/R7sbNmdF69BB
       label: forest
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CLmtCZLTvT24
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bDAZKJ6CfhbB
       label: songbird
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P9akbwF852t3
       label: singing
@@ -49,7 +49,7 @@ statements:
       label: Italian
   text:
     - |-
-      Cinta di molli piume il collo, e'l petto
+      CINTA di molli piume il collo, e'l petto
       Dolci formar suol Filomena accenti;
       Dolci accenti sì ben: ma ancor dolenti
       Che pietoso a ciascun porgon diletto.

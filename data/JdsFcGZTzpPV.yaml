@@ -6,6 +6,11 @@ metadata:
   id: JdsFcGZTzpPV
   n_id: 343158302070124192935
 statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q3665373
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+      label: (Pignatti 1999)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
@@ -13,13 +18,13 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8UjQ7UabobgD
       label: male
   work_location:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CpPUGMLmsAJZ
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cyioc6Cg5ZmN
       label: Perugia
   member_of:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BpATM36nYWpT
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dzdNN2UGikPZ
       label: Accademia degli Insensati di Perugia
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
       label: poet
   related_to:
   notable_work:
@@ -27,9 +32,9 @@ statements:
   catalog_identifier:
   present_in_work:
 assets:
+  image: https://upload.wikimedia.org/wikipedia/commons/d/db/Cesare_Caporali.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original
   iiif:
   bibtex: ""
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/JdsFcGZTzpPV.json
 content:
   markdown_content: ""

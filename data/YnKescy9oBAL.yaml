@@ -11,7 +11,7 @@ statements:
   identifier:
     - https://edit16.iccu.sbn.it/titolo/CNCE034685
   described_by_source:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HEsbswC7dBW8
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ieJs49RBeEXp
       label: (Faini 2020)
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6TbtBehFUF3E
       label: (Artese 1983)
@@ -25,7 +25,7 @@ statements:
   has_version:
     - permalink: https://edit16.iccu.sbn.it/titolo/CNCE034685
       publisher:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/k5aPQaUQUikE
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5Qde8dFUDvMN
         label: Plinio Pietrasanta
       place_of_publication:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
@@ -58,7 +58,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/k45eMWn7fDrH
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/93WD7geefJjR
       label: Fausta Tacita
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
@@ -66,9 +66,9 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGRJWn5bVFvx
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmJLgXwU8mvN
       label: Benedetto Varchi
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8FS3byBrtF9L
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QQSyUWFh6BFz
       role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
@@ -76,7 +76,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bN5CAXDKu3e4
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PCC8CHtjghqu
       label: Alessandro Piccolomini
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CgtXMynJGovX
@@ -84,7 +84,7 @@ statements:
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NUugReNRnF66
       label: Giovanna d'Aragona
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KhQrZGTQZq7d
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6EQwCjhKepGA
         label: Girolamo Ruscelli
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
       label: editor

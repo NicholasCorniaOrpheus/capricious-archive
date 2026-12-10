@@ -18,14 +18,14 @@ statements:
       label: madrigal
   contributor:
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
         label: poet
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dbbU5aPBAxvp
       label: Jacopo Sannazaro
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwQKHQGXaPrg
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
         label: composer
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PJkNAipCMYEP
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LgFX7mu4HYSP
       label: Maddalena Casulana
   part_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VPrFYjHvN4zD
@@ -36,42 +36,11 @@ statements:
       label: Monti selve fontane piagg'e sassi
   derivative_work:
   text:
-    - |-
-      Cinta di fior'un giorno
-      A la riva d'un fiume
-      Sedea la nimpha mia pescand'al'onde
-      E gli augellett'intorno
-      E gli arbor'e le fronde
-      Facean cantando fest'al suo bel lume
-      E non s'udivan venti
-      Al suon d'i dolc'accenti
-      Mentre lieta cantando
-      S'accordan l'onde seco mormorando.
   language:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
-      label: Italian
   subject:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5RYVLh7yR4s6
-      label: pastoral
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5f6kHhAxyPZh
-      label: music making
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XnhvNmB6wXvC
-      label: madrigale
   depicts:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QnXnJU93h3jw
-      label: nymph
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KvTzic2hAwWg
-      label: tree
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CLmtCZLTvT24
-      label: songbird
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P9akbwF852t3
-      label: singing
   metre:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
-      label: heptasyllable
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
-      label: hendecasyllable
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/music_composition.png
   local_asset_path: ./assets/music_compositions/casulana-monti_selve_fontane_piagg'e_sassi

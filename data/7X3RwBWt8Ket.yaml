@@ -1,0 +1,84 @@
+metadata:
+  class: PoeticWork
+  label: Perché sol di speranza io nodra il core
+  description: The poet writes from the standpoint of a female person.
+  aliases:
+  base_name: Perché sol di speranza io nodra il core
+  filename: Perché sol di speranza io nodra il core.md
+  id: 7X3RwBWt8Ket
+  n_id: 113687484345644322875
+statements:
+  identifier:
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
+      label: poem
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8J2htVzQyvHm
+      label: Aurelio Orsi
+  part_of:
+    - section: Del medesimo, In persona d'una Donna.
+      pages: 183
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CWoAQEEGbL65
+      label: Rime piacevoli di Cesare Caporali accresciute da altre sue non più stampate et con l'aggiunta d'alcune parte burlesche, e parte gravi di diversi nobilissimi ingegni
+  based_on:
+  derivative_work:
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jSo2wG8h9SDa
+      label: querelle des femmes
+  poetic_type:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
+      label: sonnet
+  metre:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
+      label: hendecasyllable
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Z4qtpZ24v7ZF
+      label: gemstone
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/he75W4YL8aFz
+      label: sigh
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VFabTiMFEU5U
+      label: weeping
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MfBWzgNTqiki
+      label: Cupid
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P9akbwF852t3
+      label: singing
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i6aLsHeCyDtH
+      label: destiny
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Wz2x6Cge5u5i
+      label: Echo
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MWBmZRqWjtgk
+      label: Narcissus
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+  text:
+    - |-
+      PErché sol di speranza io nodra il core
+      Lieto smeraldo il mio bel Lidio veste,
+      E con sembanze alteramente honeste
+      Desta al spento desir più vivo ardore.
+
+      Mache val, se di ciò frutto, né fiore,
+      Lassa, non mieto, & s'a mio danno preste
+      Son l'angosce, e i sospir? Sannolo queste
+      Rive, ch'odono il pianto, & sallo Amore.
+
+      Però che mesta, & sospirando sempre,
+      Vo' cantando il mio Fato, e'l suo bel viso,
+      In sì pietose, e dolorose tempre;
+
+      Che meraviglia è ben come diviso
+      Lo spirto, al corpo il suo vital contempre;
+      Oh ch'io non sembri un'Echo, egli un Narciso.
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
+  local_asset_path: ./assets/poems/perché_sol_di_speranza_io_nodro_il_core
+  jpg:
+    - 001.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/7X3RwBWt8Ket.json
+content:
+  markdown_content: ""

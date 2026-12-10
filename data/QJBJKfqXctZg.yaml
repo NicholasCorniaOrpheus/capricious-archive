@@ -1,0 +1,61 @@
+metadata:
+  class: Book
+  label: Sermoni funebri de vari autori nella morte de diversi animali
+  description:
+  aliases:
+  base_name: Sermoni funebri de vari autori nella morte de diversi animali
+  filename: Sermoni funebri de vari autori nella morte de diversi animali.md
+  id: QJBJKfqXctZg
+  n_id: 459841311505182178778
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE026079
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+      label: (Pignatti 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EAJhF5MxB36o
+      label: paradoxical encomium
+  title:
+    - Sermoni funebri de uari authori nella morte de diuersi animali
+  inception:
+    - value: 1548
+  has_version:
+    - publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4FVNQkPWfK4J
+        label: Gabriele Giolito de' Ferrari
+      publication_date: 1548
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE026079
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      external_source: https://books.google.it/books?id=BR0btZiCf9sC
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NTXVtd24wHkv
+      label: Ortensio Lando
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EAJhF5MxB36o
+      label: paradoxical encomium
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bz2ZiUr2xdwm
+      label: elegy
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iWMn6FHJ2W74
+      label: satire
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NRGRu3F3dpBh
+      label: animal
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/QJBJKfqXctZg.json
+content:
+  markdown_content: ""

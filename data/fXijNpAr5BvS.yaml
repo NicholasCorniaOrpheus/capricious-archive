@@ -12,6 +12,8 @@ statements:
   identifier:
     - http://www.wikidata.org/entity/Q3257803
   described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+      label: (Gigliucci 1999)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
@@ -23,8 +25,45 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XA5ekHU5qVb9
       label: Accademia degli Ortolani di Piacenza
   occupation:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VWVDBDaC8szG
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+          label: (Gigliucci 1999)
+      label: translator
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
+      label: editor
   related_to:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bCNHbMSK5pg2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FPe7JBwLeVmn
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VWVDBDaC8szG
+        label: translator
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+          label: (Gigliucci 1999)
+      label: Erasmus
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MWhorupExkYV
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VWVDBDaC8szG
+        label: translator
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+          label: (Gigliucci 1999)
+      note: According to Gigliucci, Domenichi was imprisoned after his translation of Calvin's Nicomediana.
+      label: Jean Calvin
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RmKkMEYmfcHP
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
+        label: editor
+      label: Luigi Pulci
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dRHPyUVL26Qi
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VWVDBDaC8szG
+        label: translator
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+          label: (Gigliucci 1999)
+      label: Heinrich Cornelius Agrippa
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH
       relationship:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dFBY2MBzDaiA
         label: colleague
@@ -34,9 +73,18 @@ statements:
       label: Anton Francesco Doni
   notable_work:
   interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fqNyvp8swvbU
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+          label: (Gigliucci 1999)
+      label: forgery
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/87PQoYWtaB49
+      label: Petrarchism
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/B7dYQES7bzgL
+      label: classical antiquity
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 16550
 assets:

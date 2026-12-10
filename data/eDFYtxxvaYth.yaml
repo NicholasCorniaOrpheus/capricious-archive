@@ -1,0 +1,27 @@
+metadata:
+  class: BibliographicResource
+  label: (Graf 1916)
+  description:
+  aliases:
+    - grafAttraversoCinquecento1916
+  base_name: (Graf 1916)
+  filename: (Graf 1916).md
+  id: eDFYtxxvaYth
+  n_id: 746960774305629120219
+statements:
+  identifier:
+    - https://archive.org/details/attraversoilcin00graf
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/f3oi6ct7Hshs
+      label: (Föcking et al. 2023)
+  part_of:
+  citation:
+    - "Graf, Arturo. (1888) 1916. Attraverso Il Cinquecento. Torino: E. Loescher."
+  isbn:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png
+  bibtex: ""
+  iiif:
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/eDFYtxxvaYth.json
+content:
+  markdown_content: ""

@@ -6,16 +6,23 @@ metadata:
   id: L8Tf2qNBGXFK
   n_id: 373781309115274067963
 statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q140194239
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PXXpcDi5cmLa
+      label: (Di Maro 2021)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+      label: (Arriaga Flórez and Cerrato 2019)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
   gender:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UjsFswx79X7b
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5qUeD9fGUy8s
       label: female
   work_location:
   member_of:
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
       reference:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PXXpcDi5cmLa
           label: (Di Maro 2021)
@@ -34,11 +41,6 @@ statements:
         label: Italian Women Writers
       value: A0395
   present_in_work:
-  identifier:
-    - http://www.wikidata.org/entity/Q140194239
-  described_by_source:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PXXpcDi5cmLa
-      label: (Di Maro 2021)
 assets:
   iiif:
   bibtex: ""

@@ -17,7 +17,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
       label: poem
   contributor:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2DmQmy8CrmRF
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5wC5cHCShWtm
       role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
@@ -25,8 +25,8 @@ statements:
   part_of:
     - volume: 2
       pages: 98
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/L2LbwEDxTqeF
-      label: De le rime di diuersi nobili poeti toscani, raccolte da m. Dionigi Atanagi
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kM8rrhBTRWqS
+      label: De le rime di diversi nobili poeti toscani, raccolte da m. Dionigi Atanagi
   based_on:
   derivative_work:
   subject:
@@ -35,7 +35,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KuorvRGvXbTz
       label: metaphor
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/o3hHdDx7u4u2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
       label: sonnet
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
@@ -43,7 +43,7 @@ statements:
   depicts:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FZP8Rx3LsDxz
       label: shepherd
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/gWJai6Vb7KR2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/gdDRPbY7Roww
       label: natural spring
   text:
     - |-

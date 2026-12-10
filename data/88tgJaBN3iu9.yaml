@@ -17,11 +17,11 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/67AiHmyDq9hS
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KfCiXb8PLwsb
       label: Virginia Martini Salvi
   part_of:
     - pages: 155
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PagyXFKr5PvT
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kdFMmdTS6b2C
       volume: 1
       section: Virginia Martini Salvi.
       label: Componimenti poetici delle piu' illustri rimatrici d'ogni secolo
@@ -36,14 +36,14 @@ statements:
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
   depicts:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d2QjJCcEtkiC
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7UunU9xXkJVy
       label: light beam
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nCimZWBzP648
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jyKrsXKP4Dox
       label: death
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LThUzJVzHcFH
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CdvzKPw8Avx4
       label: game
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kk4X4hY9rfnU
       label: flame

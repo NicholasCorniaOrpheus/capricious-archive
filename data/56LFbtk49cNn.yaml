@@ -17,7 +17,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CgtXMynJGovX
         label: dedicatee
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/W4sWHRRv6ZXt
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/aZzwyDRHy9pS
       label: Gustavus Selenus
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
@@ -37,12 +37,12 @@ statements:
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
   depicts:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5rXXXivjHnqu
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh
       label: ingenuity
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/k3nhzcwa5PvD
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hKKvYsoyqJkA
       label: time
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/JdDRGByiy3E8
       label: Apollo
@@ -61,7 +61,7 @@ statements:
       Come nascosto, come
       Privo sarà di nome,
       Chi tenta altrui scuoprire
-      quanto può mai celar l'arte nel dire?
+      Quanto può mai celar l'arte nel dire?
       Né palesati suoi secreti l'Arte
       Scoprirà te secreto in ogni parte.
 assets:

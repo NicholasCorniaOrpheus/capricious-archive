@@ -30,7 +30,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KX53XRWp7L4v
       label: juxtaposition
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/o3hHdDx7u4u2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
       label: sonnet
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
@@ -42,9 +42,9 @@ statements:
       label: flame
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MfBWzgNTqiki
       label: Cupid
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FHkhZJZzAo88
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6BBaDBmJsxxj
       label: thousand
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LThUzJVzHcFH
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CdvzKPw8Avx4
       label: game
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XEsomeCuBNMG
       label: chain
@@ -61,15 +61,15 @@ statements:
       In pace, in guerra, da dover, per gioco,
       Criando caldo, e gel, doglie, e diletti,
       Risi, pianti, sospir, spemi, e sospetti,
-      Vivo, e morto rendendo, aitante, e fioco:
+      Vivo, e morto rendendo, aitante, e fioco;
 
-      In me sien ispuntati, rotte, e spento,
+      In me fien ispuntati, rotte, e spento,
       Che questo cor, quest' alma, e questo petto
       È ferito, e avinta, e consumato.
 
       Che più acuti, più salde, e più infiammato
       Strali, catene, foco ser l'effetto;
-      Onde men vivo altier, lieto, e contento.
+      Onde men vivo altier, lieto, & contento.
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
   local_asset_path: ./assets/poems/amor,_gli_strali,_le_catene,_il_foco
@@ -77,4 +77,4 @@ assets:
     - 001.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/HjThxi6HoT7r.json
 content:
-  markdown_content: ""
+  markdown_content: o

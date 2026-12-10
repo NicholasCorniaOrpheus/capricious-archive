@@ -17,11 +17,11 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HSj8sEHo3rC3
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ABfqfALv8dv7
       label: Clarice de' Medici
   part_of:
     - pages: 71
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PagyXFKr5PvT
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kdFMmdTS6b2C
       volume: 1
       section: Clarice Medici.
       label: Componimenti poetici delle piu' illustri rimatrici d'ogni secolo
@@ -36,7 +36,7 @@ statements:
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
   depicts:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TNEPehjKNAaU

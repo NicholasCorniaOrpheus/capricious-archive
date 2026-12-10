@@ -15,24 +15,28 @@ statements:
       label: (Cox 2020)
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PXXpcDi5cmLa
       label: (Di Maro 2021)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+      label: (Arriaga Flórez and Cerrato 2019)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
   gender:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UjsFswx79X7b
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5qUeD9fGUy8s
       label: female
   work_location:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/noxgdEZ8TnkL
       label: Napoli
   member_of:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QNGN3E7ujjRe
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P22whGMwfeeS
       start_date: 1550
       reference:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SrWTCERreeEv
           label: (Cox 2020)
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+          label: (Arriaga Flórez and Cerrato 2019)
       label: Accademia degli Incogniti di Napoli
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
       label: poet
   related_to:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/L8Tf2qNBGXFK
@@ -54,7 +58,7 @@ statements:
       label: Orlando furioso
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 16062
   present_in_work:

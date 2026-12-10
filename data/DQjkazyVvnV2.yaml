@@ -1,0 +1,73 @@
+metadata:
+  class: NotatedMusic
+  label: Madrigali ariosi a quattro voci composti da diversi eccellentissimi autori. Libro secondo
+  description:
+  aliases:
+  base_name: Madrigali ariosi a quattro voci composti da diversi eccellentissimi autori. Libro secondo
+  filename: Madrigali ariosi a quattro voci composti da diversi eccellentissimi autori. Libro secondo.md
+  id: DQjkazyVvnV2
+  n_id: 235224786591000548793
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE044596
+    - https://rism.online/sources/993120246
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FBOOK%2FNV51030010
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WoXXLHXBBLj4
+      label: partbook
+  title:
+    - Madrigali ariosi a quatro voci composti da diversi eccellentissimi autori, novamente con somma diligentia stamparti
+  inception:
+    - value: 1558
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE044596
+      external_source: https://stimmbuecher.digitale-sammlungen.de/view?id=bsb00075412
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
+        label: Munich Digitization Center
+      IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00075412/manifest
+      publication_date: 1560
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iL2SEMjtH5ui
+        label: Antonio Gardano
+      note: Reprint
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE045479
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hbLMcBia2woA
+          label: Roma
+      publication_date: 1558
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4Fzzjufdhbsa
+        label: Antonio Barré
+      external_source: http://www.bibliotecamusica.it/cmbm/viewschedatwbca.asp?path=/cmbm/images/ripro/gaspari/_R/R203/
+  contributor:
+  subject:
+  has_part:
+  instrumentation:
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZBrLJpP5FjjZ
+      label: bassus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i2Vc3fuEVrm5
+      label: tenor
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SQnmLDT4awGE
+      label: altus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGKBYyihrFYQ
+      label: cantus
+  based_on:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/notated_music.png
+  iiif:
+    - https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00075412/manifest
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/DQjkazyVvnV2.json
+content:
+  markdown_content: ""

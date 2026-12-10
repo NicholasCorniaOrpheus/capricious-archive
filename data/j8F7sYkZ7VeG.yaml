@@ -1,0 +1,31 @@
+metadata:
+  class: Concept
+  label: fun
+  description:
+  aliases:
+    - piacevole
+    - piacevolezza
+  base_name: fun
+  filename: fun.md
+  id: j8F7sYkZ7VeG
+  n_id: 848327318599171651259
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q1255864
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+      label: (Pignatti 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XDrvy6onGzZu
+      label: emotion
+  subclass_of:
+  opposite_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fhrhGvXd7ZnD
+      label: seriousness
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/j8F7sYkZ7VeG.json
+content:
+  markdown_content: ""

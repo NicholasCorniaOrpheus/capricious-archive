@@ -1,0 +1,63 @@
+metadata:
+  class: PoeticWork
+  label: Chi mett'il piè su l'amorosa pania
+  description:
+  aliases:
+  base_name: Chi mett'il piè su l'amorosa pania
+  filename: Chi mett'il piè su l'amorosa pania.md
+  id: KrvLxEndjYg6
+  n_id: 368520285841039989721
+statements:
+  identifier:
+    - https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/WORK/019390000101_PPPP00015400C
+    - https://versologie.cz/poetree/browser/poem?corpus=it&id_poem=14508
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
+      label: poem
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3tBDveUQba76
+      label: Ludovico Ariosto
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GdXWhx79h26y
+      section: Canto XXIV, 1
+      label: Orlando furioso
+  based_on:
+  derivative_work:
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FNYPQcA7Ae9y
+      label: insanity
+  poetic_type:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/JdCmvSXCtJKC
+      label: ottava rima
+  metre:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
+      label: hendecasyllable
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kG5HwQ4avsGP
+      label: Orlando
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FNYPQcA7Ae9y
+      label: insanity
+  text:
+    - |-
+      Chi mette il piè su l'amorosa pania,
+      Cerchi ritrarlo, e non v'inveschi l'ale;
+      Che non è in somma amor, se non insania,
+      A giudizio de' savi universale:
+      E se ben come Orlando ognun non smania,
+      Suo furor mostra a qualch'altro segnale.
+      E quale è di pazzia segno più espresso
+      Che, per altri voler, perder se stesso?
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
+  local_asset_path:
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/KrvLxEndjYg6.json
+content:
+  markdown_content: ""

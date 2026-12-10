@@ -1,0 +1,67 @@
+metadata:
+  class: Book
+  base_name: Dialoghi di m. Lodovico Domenichi
+  filename: Dialoghi di m. Lodovico Domenichi.md
+  label: Dialoghi di m. Lodovico Domenichi
+  id: 2Qf9egEwymi9
+  n_id: 8200589075865452350
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE017560
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+      label: (Gigliucci 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3FmSxcCP5CUS
+      label: dialogue
+  title:
+    - Dialoghi di m. Lodouico Domenichi; cioè, d'amore, della uera nobiltà, de' rimedi d'amore, dell'imprese, dell'amor fraterno, della corte, della fortuna, et della stampa
+  inception:
+    - value: 1562
+  has_version:
+    - publication_date: 1562
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4FVNQkPWfK4J
+        label: Gabriele Giolito de' Ferrari
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE017560
+      external_source: https://books.google.it/books?id=PAfWYnkNPIIC
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fXijNpAr5BvS
+      label: Lodovico Domenichi
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YkLpQdSon2Ra
+      label: printing
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/L6aLzmbRvQqS
+      label: impresa
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/9XkyVfBG5hTX
+      label: love
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i6aLsHeCyDtH
+      label: destiny
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fqNyvp8swvbU
+      label: forgery
+  based_on:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB
+      note: The "dialogo della stampa" is related to a similar text from Doni's Marmi.
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d9pgcDgcFKzn
+          label: (Vianello 2009)
+      label: I marmi del Doni, academico peregrino
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  iiif: []
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/2Qf9egEwymi9.json
+content:
+  markdown_content: According to [(Gigliucci 1999)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ), Domenichi's _Dialoghi_ are a _patchwork_ of "honest and beautiful literary thefts".

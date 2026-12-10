@@ -1,0 +1,55 @@
+metadata:
+  class: PoeticWork
+  label: Untitled [conflicted 3]
+  description:
+  aliases: Contra à M. Pietro Aretino.
+  base_name: Untitled [conflicted 3]
+  filename: Untitled [conflicted 3].md
+  id: XorrsHCeF7r5
+  n_id: 615042911898024389877
+statements:
+  identifier:
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/f3oi6ct7Hshs
+      label: (Föcking et al. 2023)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
+      label: poem
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HDVve8zrRZwi
+      label: Francesco Berni
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CgtXMynJGovX
+        label: dedicatee
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr
+      label: Pietro Aretino
+  part_of:
+    - section: Sonetti del Medesimo.
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwcyZph2jogE
+      pages: 64
+      label: Il primo libro dell'opere burlesche, di m. Francesco Berni, di m. Gio. della Casa, del Varchi, del Mauro, di m. Bino, del Molza, del Dolce, et del Firenzuola
+  based_on:
+  derivative_work:
+  subject:
+  poetic_type:
+    - https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T]
+  metre:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
+      label: hendecasyllable
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+  text:
+    - ""
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
+  local_asset_path: ./assets/poems/chiome_d'argento_fine,_hirte_e_attorte
+  jpg:
+    - 001.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/XorrsHCeF7r5.json
+content:
+  markdown_content: ""

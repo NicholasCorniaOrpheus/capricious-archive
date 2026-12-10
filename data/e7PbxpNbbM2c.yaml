@@ -19,11 +19,19 @@ statements:
   inception:
     - value: 1583
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LFnX7JTYkXgP
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nTfey59hNUfR
           label: (Yates 1964)
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AwpgRUaYkZWy
           label: (Canone 2007)
   has_version:
+    - external_source: https://sourcelibrary.org/book/of-heroic-frenzies-bruno/page/69520588ab34727b1f042d15
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SAbJgKrWpRYN
+        label: Embassy of the Free Mind
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2ndYJApSi6Xm
+          label: London
+      publication_date: 1585
     - IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10857258/manifest
       publication_date: 1585
       place_of_publication:
@@ -35,7 +43,7 @@ statements:
       place_of_publication:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/64m48iDXC7Fc
           label: Paris
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/M4CDHkHzJWTe
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2ndYJApSi6Xm
           label: London
       publication_date: 1585
       publisher:
@@ -48,7 +56,7 @@ statements:
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/F5twPYgd9Q3X
       label: Giordano Bruno
   subject:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bQT5tjAEXHJP
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WWA58LRMXKiq
       label: philosophy
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/9QZ6MpiNNFjR
       label: poetry
@@ -65,7 +73,7 @@ statements:
   described_by_source:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AwpgRUaYkZWy
       label: (Canone 2007)
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LFnX7JTYkXgP
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nTfey59hNUfR
       label: (Yates 1964)
 assets:
   iiif:

@@ -1,0 +1,79 @@
+metadata:
+  class: Book
+  description:
+  base_name: Rime piacevoli di Cesare Caporali accresciute da altre sue non più stampate et con l'aggiunta d'alcune parte burlesche, e parte gravi di diversi nobilissimi ingegni
+  filename: Rime piacevoli di Cesare Caporali accresciute da altre sue non più stampate et con l'aggiunta d'alcune parte burlesche, e parte gravi di diversi nobilissimi ingegni.md
+  label: Rime piacevoli di Cesare Caporali accresciute da altre sue non più stampate et con l'aggiunta d'alcune parte burlesche, e parte gravi di diversi nobilissimi ingegni
+  id: CWoAQEEGbL65
+  n_id: 216782682859146621489
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE009205
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2jTZtcMb8cpv
+      label: poetry collection
+  title:
+    - Rime piaceuoli di Cesare Caporali accresciute da altre sue non più stampate; et con l'aggionta d'alcune parte burlesche, & parte graui di diuersi nobilissimi ingegni
+  inception:
+    - value: 1584
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE009216
+      publication_date: 1592
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/A4rvytnvP86g
+          label: Parma
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7p2GLjYpFHzA
+        label: Erasmo Viotti
+      external_source: https://books.google.it/books?id=12uOE3o3E6oC
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE009205
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/A4rvytnvP86g
+          label: Parma
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7p2GLjYpFHzA
+        label: Erasmo Viotti
+      publication_date: 1584
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE009206
+      IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10208014/manifest
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
+        label: Munich Digitization Center
+      external_source: https://www.digitale-sammlungen.de/en/view/bsb10208014
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RFFMqXMnRXik
+          label: Milano
+      publication_date: 1585
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZfLDNXrw4JQb
+        label: Pietro Tini
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/N6p8jUEqGz2y
+      label: Filippo Alberti
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/JdsFcGZTzpPV
+      label: Cesare Caporali
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j8F7sYkZ7VeG
+      label: fun
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  iiif:
+    - https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10208014/manifest
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/CWoAQEEGbL65.json
+content:
+  markdown_content: ""

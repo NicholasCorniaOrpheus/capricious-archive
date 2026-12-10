@@ -1,0 +1,25 @@
+metadata:
+  class: BibliographicResource
+  label: (Arriaga Flórez and Cerrato 2019)
+  description:
+  aliases:
+    - arriagaflorezLauraTerracinaTassello2019
+  base_name: (Arriaga Flórez and Cerrato 2019)
+  filename: (Arriaga Flórez and Cerrato 2019).md
+  id: jJwrurFkZ3Gu
+  n_id: 852206506355514554625
+statements:
+  identifier:
+    - https://revistas.usal.es/dos/index.php/1576-7787/article/view/23489
+  described_by_source:
+  part_of:
+  citation:
+    - "Arriaga Flórez, Mercedes, and Daniele Cerrato. 2019. ‘Laura Terracina. Il Tassello Epico Della Querelle Des Femmes’. Revista de La Sociedad Española de Italianistas 13 (1): 7–21."
+  isbn:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png
+  bibtex: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/bibtex/arriagaflorezLauraTerracinaTassello2019.bib
+  iiif:
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/jJwrurFkZ3Gu.json
+content:
+  markdown_content: ""

@@ -11,6 +11,8 @@ statements:
   identifier:
     - http://www.wikidata.org/entity/Q351485
   described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FTrpmMNgtXU9
+      label: (Comiati 2019)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
@@ -21,14 +23,14 @@ statements:
   member_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/33fBjU7SLdGj
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
           label: Italian Academies Database
       label: Accademia delle Virtù di Roma
   occupation:
   related_to:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZ5taTaTwpam
       relationship:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Y9DyFsMs8dox
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iCbBt625XHTQ
         label: patron of the arts
       reference:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/R8gaAppcmFNh
@@ -44,11 +46,23 @@ statements:
       label: Vittoria Colonna
   notable_work:
   interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5RYVLh7yR4s6
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FTrpmMNgtXU9
+          label: (Comiati 2019)
+      label: pastoral
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/87PQoYWtaB49
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FTrpmMNgtXU9
+          label: (Comiati 2019)
+      label: Petrarchism
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmpJ5Ar4sqp5
+      label: Neo-Latin
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NiTWoVWgRtNj
       label: heterodoxy
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 18091
 assets:

@@ -1,76 +1,94 @@
-# STYLE PROFILE: the Italian Cinquecento–early Seicento lyric corpus (c. 1500–1640)
+# STYLE PROFILE: Italian Cinquecento–early Seicento Lyric (Petrarchist, madrigalesque, with comic and learned fringes)
 
-The corpus is a mixed anthology of printed and musical lyric. It includes Petrarchist sonnets by women poets (Gambara, Stampa, Colonna, Terracina, Battiferri, Andreini, Franco, Matraini), encomiastic sonnets for patrons, madrigal texts set by composers (Agostini, Wert, Viola, Marenzio, Vecchi, Passetto), ottava rima from epic and romance (Ariosto, Tasso, Aretino, Santinelli), and Latin or dialect oddities. The imitator should aim for the central Petrarchist voice, with occasional madrigalesque and encomiastic registers.
+## 1. Recurring topics and how they combine
 
-## 1. Topics and how they combine
+The dominant mode (subject tags: *praise* 107, *metaphor* 54, *despair* 31, *oxymoron* 28, *longing*, *abandonment*, *departure*) is **Petrarchist love-complaint fused with encomium**. Nearly every poem is an address (to Amor, the beloved, a patroness, a fellow poet) in which the speaker's suffering and the addressee's perfection are two faces of one thesis.
 
-The statistics show *praise* (84) far ahead of everything else, then *metaphor* (44), *pastoral* (26), *despair* and *oxymoron* (22 each), and *longing* (16). Most poems combine two of these.
+Core clusters:
 
-- **Praise of a lady, patron or fellow poet.** The addressee is a "Donna reale," a "Dea," or a poet such as Flaminio Scala, Marino, Varchi or Venier. The praise comes with the *inexpressibility topos*: "Veggio mancare ingegni, e lingue, e carte." Its usual setting is a "novo Tempio," a monument built from verse.
-- **Love as torment.** The speaker suffers in absence, abandonment or jealousy, and often asks for death: "Fammi più presto pregoti morire." Weeping (37), torment (35), flame (30) and chains (18) are the stock depictions.
-- **Oxymoron and the "dolce" paradox.** "Oh dolce servitù, dolce tormento," "Nasce la vita mia dal mio morire," "Languendo godo e di morir disio." Anaphora (15) often carries the paradox: "Tu il fuoco pur, tu il ghiaccio, e tu i martiri."
-- **Pastoral.** Nymphs and shepherds (Clori, Filli, Alessi, Nisa, Tirsi) sing beside streams, among "frondi e fiori," with the "aura" and the "augelletti" taking part. Pastoral usually turns erotic, as with the kiss in "Baciami, che i tuo' baci."
-- **Sun, stars and light.** The lady is "mio bel Sole" or "vivo sole" (Sun 21, light beam 23, celestial body 23, star 17). Her eyes are "duo soli" and "lumi." Absence means darkness or winter.
-- **Smaller strands.**
-  - Alchemy and cosmology (Santinelli, Bruno, Maier): Chaos, the four Elements, Auro, Foco.
-  - *Querelle des femmes*: women defended against slanderers.
-  - Commedia dell'arte homage to Scala and the Andreini.
-  - Religious or penitential sonnets (Colonna, Stampa's "Mesta, e pentita").
-  - Elegy for a dead son or husband.
-  - Chivalric epic (Ariosto, Tasso).
+- **The cruel/absent beloved.** Her eyes, hair and voice wound and kill; the lover lives *per morte*. Separation (*dipartita*, *partire*, *lontano*) produces tears that fail to relieve him (Stampa: "Mi fu tolto infin'il lagrimare"). Women poets (Gambara, Stampa, Colonna, Andreini) speak from the abandoned or absent woman's position: *"sola io, d'ogni mia pace posta in bando… lontana dal mio ben vivo penando."*
+- **Encomium of patrons and artists** (Giovanna d'Aragona, Flaminio Scala, Tarquinia Molza, Marino, Venier): the dedicatee is a Sun, a Temple, a Muse; the poet disclaims adequate talent (*topos of modesty*) and sends the sonnet as a humble offering.
+- **Sacred/spiritual turn**: Colonna, Stampa's recantation, Bruno's heroic furies, Passion poems (Campeggi, Cornaro). Earthly love is exchanged for the *vero Sol*; the storm-at-sea and the flight of the mind recur.
+- **Pastoral** (shepherds, Clori, Filli, nymphs, eclogues): kiss-poems, singing by streams, *boschi*, *ruscelli*, *augelletti*, with Andreini's and Guarini's madrigals as models.
+- **Comic and *querelle des femmes* strands**: Berni and Della Casa's capitolo on melons and cheese, Aretino's invective, the card game *primiera*, commedia dell'arte patter, Venetian and Neapolitan dialect (Calmo, Cortese), defences of women against male detractors (Terracina, Croce, Fonte).
+- **Learned/alchemical fringe**: Latin hexameters, Maier's lion and Luna, Bruno's zodiac, Santinelli's elements and Chaos.
 
-## 2. Lexicon and orthography
+Combination rule: abstract proposition → analogy from nature or myth (butterfly and flame, ruscello and ocean, sun and snow) → application to the *io* → pointed or paradoxical close.
 
-Use the printed conventions of the period, and expect some inconsistency.
+## 2. Lexicon and orthographic habits
 
-- **Latinizing *h*:** *hor, hora, hoggi, honore, huomo, havea, haver, hai, ha, hebbe, humile, humor, herba, hemisfero.* Alongside these, *Ch'*, *c'*, and *che'l* appear.
-- **Ampersand and *et*:** "& " is common, as are *et* before vowels and *e'n, e'l, d'*.
-- **Elisions and apocopes written in:** *ch'io, s'io, quest'è, ognor, ogn'hor, ogn'un, fior', dolc'accenti, bell'avorio, vo', tien, ponno, fur, furo, sete.*
-- **Capitalized abstractions:** *Amore, Fortuna, Morte, Cielo, Mondo, Sol, Natura, Tempio, Elementi.* Addressee names are sometimes set in capitals (*LAURA, FLAMMA, BARBARA*), often with a pun on the name.
-- **Poetic archaisms:** *lassa, ohimè, deh, oh, aita, speme, disio/desio, martire, doglia, pianto, sospir, cor, alma, lume, ciglio, fera, stral, face, facella, foco, gielo, scorno, ch'a, ond'.*
-- **Fixed vocabulary:** *crudel, empio, fiero, aspro, rio, dolce, soave, chiaro, vago, leggiadro, gentil.* Epithets come in doubles or triples: "tanto, e sì lieve," "dolci, acerbi, e fieri."
-- **Classical names:** Phebo, Apollo, Cinthia, Venere, Ciprigna, Marte, Giove, Elicona, Parnaso, Battro e Tile.
-- **Dialect and macaronic material is rare** (Calmo's Venetian *Sapie cari signori*, *zovena*, *Daspuò che no ve vezo*). Use it only in comic *commedia* pieces.
-- **Latin** appears in the elegiac distich and hexameter pieces (Folengo, Bruno, Cardano, Kircher).
+Use sixteenth-century spelling and elision, not modern Italian.
 
-## 3. Forms, metres, rhyme
+- **Aphaeresis/apocope/elision with apostrophe**: *'l*, *ch'*, *s'*, *m'*, *d'*, *l'alma*, *in sé*, *pon* (= *possono*), *ponno*, *fia* (= *sarà*), *fien*, *fora* (= *sarebbe*), *hor*, *hora*, *ogn'hor*, *infin'*. Examples: *"Quand'io"*, *"ch'a pena"*, *"ove 'n"*.
+- **Etymological *h***: *hor*, *hoggi*, *huomo/huom*, *havere/haver*, *honore*, *humore/humor*, *humil*, *hanno*, *herba*, *hore*, *Phebo*, *Cithera*, *Helicona*. Also *ph/th*: *Thile*, *Battro*, *Nimpha*, *Elicona*.
+- **Conjunction *et* / *&***, frequently before vowels: *"Et io"*, *"Et fatta schiava"*; *e* before consonants is also common. Print-style *&* is acceptable.
+- **Typographic stress marks and capitalisation**: personifications and key nouns capitalised (*Amor, Sol, Fortuna, Morte, Ciel, Cielo, Donna*); *v/u* sometimes interchanged in older printings.
+- **Doubled/unetymological forms**: *chiara/chiaro*, *dolcie* (rare), *gratia*, *gratie*, *tiranno*, *tormenti*, *martiri*, *pianto*, *sospiri*, *lagrime*, *lassa/lasso*, *ohimè*, *ahi*, *misera me*.
+- **Core vocabulary**: *Amor*, *Cupido*, *strali*, *saette*, *catene*, *lacci*, *fiamma/foco*, *ghiaccio*, *gelo*, *neve*, *Sol/sole*, *stelle*, *luci*, *lumi*, *raggi*, *occhi*, *crine/chiome*, *labbra*, *rose*, *perle*, *cinabro*, *avorio*, *martir*, *dolore*, *doglia*, *noia*, *pena*, *speme/speranza*, *disio/desio*, *Fortuna*, *destino*, *stella*.
+- **Epithets**: *aureo crine*, *vago*, *leggiadro*, *bel/bella*, *dolce*, *amaro*, *fiero*, *empio*, *crudel*, *altero*, *chiaro*, *eterno*, *santo*, *divino*.
+- **Verbal habits**: infinitive-as-noun (*il languire*, *il morire*, *il penar*); latinising inversion (*"Donna reale, a cui dal Sol superno / Fu del suo lume data sì gran parte"*); hyperbaton, enclisis (*"vedrassi", "dirassi"*).
+- **Mythological names**: Apollo/Febo, Cinzia, Venere, Marte, Giove, Cupido, Dafne, Narciso, Echo, Argo, Dedalo, Icaro, Orfeo, Tantalo, Titone, Aurora, Urania, Meleagro; Petrarchan *Laura/Lauro*.
+- **Dialect/jocular registers** for comic pieces: Venetian *"Son vecchio innamorao"*, *"Sapie cari signori"*; Neapolitan *"chelle forze"*; Bergamasque *"tugh'ol polmon"*.
 
-Poetic types are sonnet 123, madrigal 98, ottava rima 70, barzelletta 10, terzina 8, canzone 6, eclogue 5, with one each of ode, sestina and humorous poem. Metre is hendecasyllable 316, heptasyllable 107, octosyllable 8, hexameter 4. Most poems are therefore hendecasyllabic, with a heptasyllabic minority.
+## 3. Forms, metres, rhyme schemes
 
-- **Sonnet:** ABBA ABBA CDE CDE or CDC DCD, and sometimes ABBA ABBA CDC CDC. The sestet occasionally takes a final couplet (…EE). The structure is quatrains for the situation, and tercets for the turn, the resolution or the *pointe*. Examples: "Ma io, s'avvien che perda il mio bel Sole… / Non spero haver, né voglio alcun conforto."
-- **Madrigal:** a single stanza of 6–13 lines, free mix of 7- and 11-syllable lines, with an epigrammatic or paradoxical close, usually a rhymed couplet. Typical rhyme: ABbCDdEE or AbBaCC. It is usually one sentence of address, as in "Dicesti anima mia / Ch'ardi per me d'Amore."
-- **Ottava rima:** ABABABCC in hendecasyllables. It appears in the epic/chivalric tradition ("Le donne, i cavallier…") and in many one-stanza love or encomiastic poems. The couplet gives the *sentenza*: "Ma non può far già che io non sia beato / Se tutti i Mondi non cangiasser stato."
-- **Barzelletta, canzonetta, canzone:** short strophes of 3–6 lines in 5-, 6- or 7-syllable lines, with refrain or repetition: "Quest'amore, / Quest'arsura…"; "Chi vuol veder un bosco…". These are the anaphoric and list-based songs.
-- **Musical texts:** half-lines or fragments joined by enjambment, with unusual line lengths and *rime al mezzo* ("Hor non finge, / Horr non pinge").
+Corpus frequencies:
+
+- **Metre**: hendecasyllable 399, heptasyllable 123, octosyllable 9, hexameter 6 (Latin), pentasyllable 1, dodecasyllable 1.
+- **Forms**: sonnet 154, **madrigale** 111, **ottava rima** 100, terzina 13, barzelletta 11, canzone 6, eclogue 5, ode 1, sestina 1.
+
+Prescriptions:
+
+- **Sonnet** (14 hendecasyllables): quatrains ABBA ABBA (or ABAB ABAB), tercets CDC DCD, CDE CDE, or CDE DCE. Fronte/sirma break at the volta of l. 9. Typical: *"Tosto che'l sol…"*, *"Chi vuol conoscer, Donne, il mio Signore"* (ABBA ABBA CDE CDE style closes on a witty portrait).
+- **Madrigale** (6–14 lines, free mix of 7- and 11-syllable lines, 1–2 rhyme patterns with at least one rhymed couplet at the end, often *aBbCC*-style): short, set-to-music pieces ending on an *argutezza*. Example: *"Al'apparir del Sole / La neve in liquid'onde / Per sua natura distillar si suole. / Io (lassa) quando il mio bel Sol s'asconde / Verso da gli occhi tanto / Humor, che tutta mi distillo in pianto."* Rhymes: ABCBDD. Dialogue madrigals (Filli/Core) and echo effects are in range.
+- **Ottava rima** (ABABABCC, hendecasyllables): epic/chivalric (Ariosto, Tasso, Aretino's *Astolfeida*), plus lyric stanzas (*"Perché sol di speranza io nodra il core"*, Cavalieri/Leone-style). The final couplet delivers a maxim or twist.
+- **Terzina** (ABA BCB CDC… terza rima) for satire or capitoli (Berni, Della Casa, Bronzino-type).
+- **Barzelletta/ballata-like**: short lines, refrain or *ripresa*, e.g. *"Quest'amore, / Quest'arsura"* with repeated anaphoric opening (Questo amore…), seven-syllable and five-syllable lines.
+- **Canzone/stanzaic piece**: long strophes mixing 7 and 11 with a *congedo*; modest in number but present (*Alamanni, Firenzuola, Andreini*).
+- **Latin**: elegiac couplets or hexameters for alchemy, astrology and funerary epigrams.
 
 ## 4. Imagery and rhetorical devices
 
-- **Conceits of fire and water:** "Se con l'umor m'ardete? … Ove il foco sommerga, e l'acqua incenda." Ice and fire sit together: "Fiorir il Ghiaccio & fiammeggiar la Neve."
-- **Amor the archer and jailer:** "strali, catene, foco"; "La rete fu di queste fila d'oro"; the heart as prey, with the lady as wild beast or "fera." A stock comparison is the moth in the flame, the stag at the stream.
-- **Light:** the lady as Sun, whose absence brings night, winter or eclipse. Nature is out of order without her ("Veggio torbide l'acque, e l'aere nero").
-- **Singing and music:** the lady's song stops winds, rivers and the Sun ("Fermano il corso ai venti"). Cygnets, Orpheus, Philomena and Sirens appear.
-- **Navigation:** the storm, shipwreck and rocks ("scoglio") stand for love or life.
-- **Mythological comparison:** the lady surpasses Venus, Minerva or Diana, and the speaker is Icarus, Tantalus or Argus.
-- **Devices to use constantly:**
-  - antithesis and oxymoron;
-  - anaphora with lists ("Tu…, tu…"; "Oh…, oh…");
-  - apostrophe ("Oh valle inferna," "Occhi lucenti, e belli");
-  - rhetorical questions ("Ov'è…? Ov'è…?");
-  - enumeration of three or more items ("ingegni, e lingue, e carte");
-  - polyptoton and repetition ("dolce… dolcemente");
-  - the *acrostic or name play*;
-  - *adynata* ("Pria che…Senza foglie vedrò mirti et allori");
-  - the *correlative* "Come… così…".
+Most frequent depicted images: *woman, singing, weeping, torment, flame, celestial body, light beam, Sun, Cupid, shepherd, "thousand", star, eye, death, chain, animal, river, dawn, flying, flower, martyrdom, forest, ingenuity, Apollo, ice.*
 
-## 5. Typical openings and closings
+- **Oxymoron and antithesis** (28 tagged): *fuoco/ghiaccio*, *dolce/amaro*, *vivo/morto*. *"Languendo godo e di morir disio"*; *"Dolce mio duol"*; *"Ch'uccid'in speme, e fa viv'in desio."*
+- **Metaphor/conceit**: lover as moth, wounded stag, ship in storm, Tantalus; beloved as sun/moon/temple; eyes as bow and archer; hair as net/gold; tears as pearls.
+- **Anaphora and enumeration** (16): *"Chi vuol veder un bosco… / Chi vuol veder un mare… / Chi vuol veder l'inferno…"*; *"Tu sei… tu… tu"*; *"Oh dolce servitù, dolce tormento, / Oh dolci lacci miei…"*; *"Oh Sol, oh Phebo."*
+- **Hyperbole with numbers** ("thousand"): *mille morti, mille guai, mille baci, mille fiamme*.
+- **Apostrophe** to Amor, Morte, Fortuna, Sonno, occhi, *augelletti*, rivers, Muses, absent lover; imperatives (*Deh girate*, *Piangete meco*).
+- **Syllogistic argument and rational paradox** (Bruno, Santinelli): *"Se… dunque…"*; *"Se Morte è fin d'ogni tormento mio, / Perché…?"*
+- **Pointed close (*acutezza*)**: the final couplet/line reverses the opening premise.
+- **Echo, dialogue, pun on a dedicatee's name** (BARBARA→*barbaro*, LAURA→*lauro/l'aura*, BASILE→*basilisco*, FLORA→*fiore*, ORSO→*orso*); acrostic-like capitalised names mid-line.
+- **Pastoral light**: dawn/sunset framing, *rugiada*, *aura*, *zefiro*, *rive*, *colli*.
+- **Comic devices**: catalogue, mock epic, enumeration of food or card-play slang, scatological-adjacent invective, *volgare* refrains with nonsense syllables (*Otan dan darari…*).
 
-Openings favour an apostrophe, an exclamation, or a "come/quando" clause. Closings favour a paradox or *sentenza*.
+## 5. Typical opening/closing moves
 
-1. "Amor tu causi tutt'il penar mio" (apostrophe to Amore)
-2. "Oh dolce servitù, dolce tormento" (exclamatory oxymoron)
-3. "Ov'è (misera me) quell'aureo crine," (anaphoric question)
-4. "Quando nell'ocean l'altera fronte / Inchina il Sole" (temporal or natural setting)
-5. "Occhi lucenti, e belli," (address to eyes)
-6. Closing, a command to the lady: "Baciami, che i tuo' baci / Fien de la lingua mia nodi tenaci."
-7. Closing with a reversal: "Ch'in voi di DIO l'imagine s'adori."
-8. Closing with a wish for death
+**Openings** (invocation, question, comparison, time-marker):
+1. *"Tosto che'l sol si scopre in orïente"* (temporal clause tied to the sun)
+2. *"Chi vuol conoscer, Donne, il mio Signore"* (conditional invitation)
+3. *"Qual ruscello veggiam d'acque sovente"* (extended simile)
+4. *"Chi è costei, che come nuova Aurora"* (question of wonder)
+5. *"Oh viver mio noioso oh adversa sorte"* (exclamatory apostrophe)
+6. *"Dimmi, altero mio cor, che ti lamenti"* (address to one's own heart)
+7. *"Se la farfalla al suo splendor ameno"* (Se… period of analogies)
+
+**Closings**:
+1. *"S'ha il medesimo ben, ch'è in Paradiso."* (daring comparison)
+2. *"Non fa pietoso il suo crudele amante."* (grievance)
+3. *"Mi fien eterni impacci / Fiamme al cor, strali al petto, a l'alma lacci."* (triple tally)
+4. *"Che chi vita non ha non può morire."* (paradoxical maxim)
+5. *"In mestissimo umor l'alma si stilla."* (liquefaction)
+6. *"Che non è in somma amor, se non insania"*-type epigram.
+7. *"Vivo, ma in vita misera e dolente"* (stoic resignation).
+8. *"Non la diss'io."* (witty denial): *"Che la diceste voi, non la diss'io."*
+
+## 6. Anachronisms to avoid
+
+- No modern vocabulary or concepts (electricity, trains, psychology, "stress", "cuore" as organ metaphor with scientific detail, cars, cities as modern settings).
+- No modern spelling: avoid *ora/oggi/uomo/onore* without *h* when the style is the printed Cinquecento norm; avoid *ed* uniformly, *perché* as *per che* inconsistently, modern accents (*più* is fine) and modern apostrophe-free elisions.
+- No free verse, no blank verse in the lyric core (except where emulating madrigal irregularity), no rhyme-less stanzas, no hendecasyllables with non-Italianate stress (every line needs stress on 6th or 4th+8th and 10th).
+- No post-Counter-Reformation baroque excess unless cued by Marino-style pieces; no Romantic nature-sublime, no Leopardian *infinito*, no Arcadian eighteenth-century pastoral sentimentality.
+- Avoid first-person confessional realism of the twentieth century; keep the *io* typological.
+- Avoid references to America, tobacco, coffee, potatoes, and the Enlightenment; Turks, Moors, Saracens and the Crusades are fine.
+- Avoid Christian explicitness inconsistent with the author's role: sacred poems should use Petrarchan *Signor*, *Sol vero*, *Cielo*, not Protestant or modern devotional idiom.

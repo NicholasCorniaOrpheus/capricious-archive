@@ -1,0 +1,55 @@
+metadata:
+  class: MusicComposition
+  label: Morte? che voi, te bramo? eccomi apresso (Casulana)
+  description:
+  aliases:
+  base_name: Morte? che voi, te bramo? eccomi apresso (Casulana)
+  filename: Morte? che voi, te bramo? eccomi apresso (Casulana).md
+  id: j8ZWJ8NZk9sV
+  n_id: 848444142437019693624
+statements:
+  identifier:
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FWORK%2F166010000010101_000000055700C
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KXJH8TbUTZHm
+      label: madrigal
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
+        label: poet
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TwwwckQcLZ2u
+      label: Serafino Aquilano
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LgFX7mu4HYSP
+      label: Maddalena Casulana
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VPrFYjHvN4zD
+      label: Di Maddalena Casulana il secondo libro de madrigali a quattro voci
+  instrumentation:
+  based_on:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XXWueSsMEypB
+      label: Morte? che voi, te bramo? eccomi apresso
+  derivative_work:
+  text:
+    - ""
+  language:
+  subject:
+  poetic_type:
+  depicts:
+  metre:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/music_composition.png
+  local_asset_path: ./assets/music_compositions/casulana-morte?_che_voi,_te_bramo?_eccomi_apresso
+  jpg:
+    - a_001.jpg
+    - b_001.jpg
+    - c_001.jpg
+    - t_001.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/j8ZWJ8NZk9sV.json
+content:
+  markdown_content: ""

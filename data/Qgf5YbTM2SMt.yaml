@@ -1,0 +1,46 @@
+metadata:
+  class: Agent
+  base_name: Fabrizio Luna
+  filename: Fabrizio Luna.md
+  label: Fabrizio Luna
+  id: Qgf5YbTM2SMt
+  n_id: 467982462416074539380
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q15452845
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+      label: (Arriaga Flórez and Cerrato 2019)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
+      label: human
+  gender:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8UjQ7UabobgD
+      label: male
+  work_location:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/noxgdEZ8TnkL
+      label: Napoli
+  member_of:
+  occupation:
+  related_to:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4qz9ARSJbUuJ
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Suz7rsETHhET
+        label: correspondent
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+          label: (Arriaga Flórez and Cerrato 2019)
+      label: Laura Terracina
+  notable_work:
+  interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/g3NvasDg98iG
+      label: language
+  catalog_identifier:
+  present_in_work:
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Qgf5YbTM2SMt.json
+content:
+  markdown_content: ""

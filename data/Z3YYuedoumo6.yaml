@@ -33,16 +33,16 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XnhvNmB6wXvC
       label: madrigale
   metre:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
   depicts:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P9akbwF852t3
       label: singing
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CLmtCZLTvT24
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bDAZKJ6CfhbB
       label: songbird
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LVFgSQZJH6F8
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hRkxbb2n7ssj
       label: swan
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7WzaN4hdqgqS
       label: volvelle
@@ -59,7 +59,7 @@ statements:
       All' apparir delle splendenti ruote
       Di questo vivo Sole
       Ogn'un canti, e l'honori,
-      Quello ch' a se per ritenerlo indarno
+      Quello ch'a se per ritenerlo indarno
       Campi, e strade inondò rapido l' Arno.
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png

@@ -13,9 +13,11 @@ statements:
   described_by_source:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ivSf6Tv3TzY8
       label: (Moroncini 2020)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hFptAP5NQDkL
+      label: (Procaccioli and Romano 1999)
   instance_of:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2zJ3QRUFy4nX
-      label: humorous poetry
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ckEmuMKavtj2
+      label: commentary
   title:
     - Commento di ser Agresto da Ficaruolo sopra la prima ficata del padre Siceo
   inception:
@@ -30,15 +32,19 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8FS3byBrtF9L
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QQSyUWFh6BFz
       label: Annibale Caro
   subject:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iWMn6FHJ2W74
       label: satire
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NiTWoVWgRtNj
       label: heterodoxy
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2zJ3QRUFy4nX
+      label: humorous poetry
   has_part:
   based_on:
+  metre:
+  poetic_type:
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
   iiif:
@@ -46,4 +52,4 @@ assets:
   bibtex: ""
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/HzPXE7WaMdCM.json
 content:
-  markdown_content: Humorous poem with hidden connotations of [heterodoxy](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NiTWoVWgRtNj), according to [(Moroncini 2020)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ivSf6Tv3TzY8).
+  markdown_content: Humorous poems with hidden connotations of [heterodoxy](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NiTWoVWgRtNj), according to [(Moroncini 2020)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ivSf6Tv3TzY8).

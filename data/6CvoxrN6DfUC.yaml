@@ -18,29 +18,29 @@ statements:
       label: aria
   contributor:
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
         label: poet
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU
       label: Isabella Andreini
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwQKHQGXaPrg
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
         label: composer
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/JWaXsJnG7wBB
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hLL5FBTtmqGc
       label: Domenico Brunetti
   part_of:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TTsgwS8XBCFM
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUDLLbHKnwpS
       label: L'Euterpe di Domenico Brunetti
   instrumentation:
   based_on:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UwF2GZLoZGyW
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/JAER9yhbSh4r
       label: Deh girate, luci amate
   derivative_work:
   text:
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/music_composition.png
-  local_asset_path: ./assets/music_compositions/brunetti-care_gioie,_che_le_noie
+  local_asset_path: ./assets/music_compositions/brunetti-deh_girate,_luci_amate
   jpg:
-    - fs_001.jpg
+    - 001.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/6CvoxrN6DfUC.json
 content:
   markdown_content: ""

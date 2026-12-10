@@ -41,20 +41,20 @@ statements:
   depicts:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AkfWFSmvPUnJ
       label: kiss
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FHkhZJZzAo88
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6BBaDBmJsxxj
       label: thousand
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/T3ehoUUCyhWR
       label: dawn
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QnXnJU93h3jw
       label: nymph
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZadN4FPyf8fk
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V4NG9KmCxmGt
       label: Zeus
   language:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
       label: Italian
   text:
     - |-
-      Care gioie,
+      CAre gioie,
       Che le noie
       De' sospir mandate in bando
       Quel diletto,
@@ -62,7 +62,7 @@ statements:
       Scopran gli occhi sfavillando.
 
       Hor non finge,
-      Horr non pinge
+      Hor non pinge
       Con sua squadra falsa, e vaga
       Sogno vano
       Quella mano,
@@ -75,7 +75,7 @@ statements:
       Hor consenti,
       Ch'io ti porga mille baci.
 
-      Fresche rose,
+      Fresche rose
       Ove pose
       D'Ibla il mel cortese Amore
       Pur delibo
@@ -83,8 +83,8 @@ statements:
       Premio altier del mio dolore.
 
       Parolette
-      Vezzosette,
-      Per cui già bear mi sento,
+      Vezzosette
+      Per cui già bear mi sento
       Pur v'ascolto,
       Né m'è tolto
       Da l'Aurora il mio contento.
@@ -98,10 +98,10 @@ statements:
 
       Ma vaneggio
       Me n'aveggio
-      Belle ninfe ella non toglie.
+      Belle Ninfe ella non toglie.
       Ah pur Giove
       Non ritrove
-      Forma nuova, e me ne spoglie.
+      Forma nova, e me ne spoglie.
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
   local_asset_path: ./assets/poems/care_gioie,_che_le_noie

@@ -21,25 +21,30 @@ statements:
   member_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NHx6kTUABgvu
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
           label: Italian Academies Database
       label: Accademia Veniera
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cn2nwNxEPhn9
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8SSZXxbeWwV7
       reference:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6TbtBehFUF3E
           label: (Artese 1983)
       label: Compagnia dei Pastori Fratteggianti
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
       label: poet
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwQKHQGXaPrg
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
       label: composer
   related_to:
   notable_work:
   interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mXh2Rsv82eCY
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jcCzXG7EqUGy
+          label: L'oracolo di m. Girolamo Parabosco
+      label: astrology
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 20353
   present_in_work:

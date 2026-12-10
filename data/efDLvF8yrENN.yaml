@@ -26,10 +26,10 @@ statements:
       external_source: https://www.digitale-sammlungen.de/en/view/bsb10189765
       publication_date: 1590
       holding_institution:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/T648K9QCGaj9
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
         label: Munich Digitization Center
       publisher:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QjaPJegKmifA
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EMxuEXgrWyCc
         label: Benedetto Mamarello
       permalink: https://edit16.iccu.sbn.it/titolo/CNCE009212
       note: Reprint
@@ -58,6 +58,8 @@ statements:
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/N6p8jUEqGz2y
       label: Filippo Alberti
   subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j8F7sYkZ7VeG
+      label: fun
   based_on:
   catalog_identifier:
   has_part:

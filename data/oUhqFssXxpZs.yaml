@@ -1,0 +1,67 @@
+metadata:
+  class: Book
+  label: Dialogi piacevoli di m. Niccolò Franco
+  description: The original version was censored by the Church authorities, leading to a revised version in 1590.
+  aliases:
+  base_name: Dialogi piacevoli di m. Niccolò Franco
+  filename: Dialogi piacevoli di m. Niccolò Franco.md
+  id: oUhqFssXxpZs
+  n_id: 938281333115441981653
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE019813
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PuqZe83dC98B
+      label: (Pignatti 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3FmSxcCP5CUS
+      label: dialogue
+  title:
+    - Dialogi piaceuoli di m. Nicolo Franco
+  inception:
+    - value: 1539
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE079848
+      publication_date: 1590
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      note: Revised version after censorship by Church authorities.
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/527VzaXr8x3y
+        label: Altobello Salicato
+    - place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publication_date: 1539
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TVEEJFSfFJbz
+        label: Giovanni Giolito de' Ferrari the Elder
+      external_source: https://books.google.be/books?id=D6xkAAAAcAAJ
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FT6sXinVSifo
+      label: Niccolò Franco
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NiTWoVWgRtNj
+      label: heterodoxy
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FkFdveN9Jpbm
+      label: censorship
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j8F7sYkZ7VeG
+      label: fun
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/oUhqFssXxpZs.json
+content:
+  markdown_content: ""

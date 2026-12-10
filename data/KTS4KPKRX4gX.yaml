@@ -14,6 +14,8 @@ statements:
   described_by_source:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
       label: RePIM
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hnvKnHT6Re4X
+      label: (Robinson 2003)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2jTZtcMb8cpv
       label: poetry collection
@@ -46,7 +48,7 @@ statements:
   subject:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jjYHNotSf9rt
       label: ars combinatoria
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bQT5tjAEXHJP
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WWA58LRMXKiq
       label: philosophy
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YhKrNQitoXh8
       label: art of memory
@@ -56,6 +58,8 @@ statements:
   catalog_identifier:
   has_part:
   depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7WzaN4hdqgqS
+      label: volvelle
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
   iiif:

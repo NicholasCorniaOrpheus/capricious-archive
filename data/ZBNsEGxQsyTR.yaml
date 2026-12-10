@@ -17,7 +17,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EGiqL2BY3FZ7
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KWbPAfrqknMC
       label: Virgil
   part_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GFFt3W3Ertgn
@@ -29,10 +29,10 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5RYVLh7yR4s6
       label: pastoral
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8cSCusLrr4RD
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Y4DUWxARcuf9
       label: eclogue
   metre:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LdZT89xoVRXU
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Azrhjgj5fX93
       label: hexameter
   depicts:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FZP8Rx3LsDxz

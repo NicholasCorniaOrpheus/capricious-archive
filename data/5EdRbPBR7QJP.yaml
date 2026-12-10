@@ -1,0 +1,71 @@
+metadata:
+  class: Book
+  label: De le lettere facete, et piacevoli di diversi grandi huomini, et chiari ingegni, raccolte per Dionigi Atanagi
+  description:
+  aliases:
+  base_name: De le lettere facete, et piacevoli di diversi grandi huomini, et chiari ingegni, raccolte per Dionigi Atanagi
+  filename: De le lettere facete, et piacevoli di diversi grandi huomini, et chiari ingegni, raccolte per Dionigi Atanagi.md
+  id: 5EdRbPBR7QJP
+  n_id: 66477028933164799095
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE003327
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJWWWdGAKDuN
+      label: letter collection
+  title:
+    - De le lettere facete, et piaceuoli di diuersi grandi huomini, et chiari ingegni, raccolte per Dionigi Atanagi, libro primo, hora la prima uolta posto in luce
+  inception:
+    - value: 1560
+  has_version:
+    - external_source: https://books.google.it/books?id=BOsTBdGZ3b4C
+      publication_date: 1582
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/b2UXqeEpLrkS
+        label: Aldo Manuzio
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE003332
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE003327
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publication_date: 1560
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RDcuksnd8wbF
+        label: Bolognino Zaltieri
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HDVve8zrRZwi
+      label: Francesco Berni
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QQSyUWFh6BFz
+      label: Annibale Caro
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
+        label: editor
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6W8dn8W7kWhU
+      label: Dionigi Atanagi
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/29wnKZRNaLcB
+      label: epistolary network
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/5EdRbPBR7QJP.json
+content:
+  markdown_content: ""

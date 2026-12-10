@@ -1,0 +1,20 @@
+metadata:
+  class: Concept
+  base_name: collection of literary works
+  filename: collection of literary works.md
+  label: collection of literary works
+  id: mQxGXBF6VnoU
+  n_id: 895653024655247060210
+statements:
+  instance_of:
+  subclass_of:
+  opposite_of:
+  identifier:
+    - http://www.wikidata.org/entity/Q108329152
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/mQxGXBF6VnoU.json
+content:
+  markdown_content: ""

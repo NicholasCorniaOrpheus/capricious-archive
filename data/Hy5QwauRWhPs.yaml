@@ -1,0 +1,30 @@
+metadata:
+  class: Concept
+  label: major arcana
+  description:
+  aliases:
+    - triomphi
+    - trionfi
+    - arcani maggiori
+  base_name: major arcana
+  filename: major arcana.md
+  id: Hy5QwauRWhPs
+  n_id: 329471942191081500271
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q11158357
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/my6YsDbEHxhR
+      label: artificial object
+  subclass_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/JY49Nv49qscR
+      label: tarot card game
+  opposite_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Hy5QwauRWhPs.json
+content:
+  markdown_content: ""

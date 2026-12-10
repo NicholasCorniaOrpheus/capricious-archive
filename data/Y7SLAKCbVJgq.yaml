@@ -1,0 +1,81 @@
+metadata:
+  class: PoeticWork
+  label: Lungo le salse Rive di Cithera
+  description:
+  aliases:
+  base_name: Lungo le salse Rive di Cithera
+  filename: Lungo le salse Rive di Cithera.md
+  id: Y7SLAKCbVJgq
+  n_id: 621041620488915597209
+statements:
+  identifier:
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
+      label: poem
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FT6sXinVSifo
+      label: Niccolò Franco
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Y3Jwbrj3dHc5
+      pages: 129
+      label: Dialogi maritimi di m. Gioan Iacopo Bottazzo. Et alcune rime maritime di m. Niccolò Franco, et d'altri diversi spiriti, dell'Accademia de gli Argonauti
+  based_on:
+  derivative_work:
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ndYmAKz88N5Q
+      label: praise
+  poetic_type:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
+      label: sonnet
+  metre:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
+      label: hendecasyllable
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/9bHS2Z6zpJ6k
+      label: Venus
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/S5hzNX4dsXEz
+      label: ocean
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fMkueRFfe6an
+      label: spring
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/S2y5UAT62kde
+      label: celestial body
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZZ7z4hfQpQgV
+      label: abyss
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3MoZqbsEYRXS
+      label: Cloanthus
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ENRKjhYFXN4M
+      label: Galatea
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+  text:
+    - |-
+      Lungo le salse Rive di Cithera
+      Venere un giorno si mostrava al mare,
+      Et vaga in sé de le bellezze care
+      Menava in giro la sua conca altera.
+
+      La dolce del bel viso Primavera
+      Facea 'l Verno d'e venti a forza stare.
+      Sol l'onde parean dir co'i mormorare,
+      Ecco la gloria de la terza Sphera.
+
+      Mille nochier', a l'apparir di fuora
+      Riconosciuta al volto Citherea,
+      Tutti a lei ratto s'inchinaro allhora.
+
+      Et io (disse Cloanto) oh bella Dea
+      Però con gli altri mi t'inchino anchora,
+      Per ch'al vederti, i' veggio Galathea,
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
+  local_asset_path: ./assets/poems/longo_le_salse_rive_di_cithera
+  jpg:
+    - 001.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Y7SLAKCbVJgq.json
+content:
+  markdown_content: ""

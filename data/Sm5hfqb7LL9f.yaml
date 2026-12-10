@@ -11,12 +11,12 @@ statements:
   instance_of:
   contributor:
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwQKHQGXaPrg
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
         label: composer
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EfY2dL7MpgHY
       label: anonymous
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
         label: poet
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Lb2oTLg4h2DU
       label: Vittoria Colonna
@@ -44,16 +44,16 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XnhvNmB6wXvC
       label: madrigale
   depicts:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZoqcMSppVGt
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bVMrTZcxS2KL
       label: shadow
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nCimZWBzP648
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jyKrsXKP4Dox
       label: death
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d2QjJCcEtkiC
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7UunU9xXkJVy
       label: light beam
   metre:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
   described_by_source:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4

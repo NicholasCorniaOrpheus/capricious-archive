@@ -1,0 +1,43 @@
+metadata:
+  class: EmblemClass
+  label: Quel che più mi molesta ascondo, et taccio
+  description: Suggestive emblem of the Accademia dei Pellegrini, depicting a masked woman (menzogna?) sitting on a tree trunk.
+  aliases:
+  base_name: Quel che più mi molesta ascondo, et taccio
+  filename: Quel che più mi molesta ascondo, et taccio.md
+  id: A7Z8vuzCtanN
+  n_id: 167095033134784580645
+statements:
+  identifier:
+  described_by_source:
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EeZ4bUwdHyrE
+      label: deception
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/e9XsGgE5dE8h
+      label: mask
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LBUMoVayqW8X
+      label: woman
+  part_of:
+  used_by:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj
+      reference:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4zUWz4U5nefX
+        label: La zucca del Doni
+      label: Accademia dei Pellegrini
+  motto:
+    - Quel che più mi molesta ascondo, et taccio
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH
+      role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      label: Anton Francesco Doni
+assets:
+  image: ""
+  local_asset_path: ./assets/emblems/quel_che_più_mi_molesta_ascondo,_et_taccio
+  jpeg:
+    - 001.jpeg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/A7Z8vuzCtanN.json
+content:
+  markdown_content: ""

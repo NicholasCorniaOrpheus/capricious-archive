@@ -33,14 +33,14 @@ statements:
       publication_date: 1579
       external_source: https://stimmbuecher.digitale-sammlungen.de/view?id=bsb00075415
       holding_institution:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/T648K9QCGaj9
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
         label: Munich Digitization Center
       IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075415/manifest
   contributor:
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwQKHQGXaPrg
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
         label: composer
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AcRv2wudsTSk
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dyWjK7Q3Qbvs
       label: Marco Antonio Ingegneri
   subject:
   has_part:

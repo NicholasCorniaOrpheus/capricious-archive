@@ -7,6 +7,11 @@ metadata:
   id: Vk7WPkWbFVrj
   n_id: 572409616870017486131
 statements:
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7e7My82bBVVW
+      label: (Girotto 2017)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k
+      label: (Masi 1999)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7oCzU3jd2dSu
       label: academia fictiva
@@ -19,17 +24,14 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VQtqbRoGY6GZ
         label: founder
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bCNHbMSK5pg2
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH
       label: Anton Francesco Doni
   interested_in:
   notable_work:
-  described_by_source:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NS6fqALKYqRu
-      label: (Girotto 2017)
 assets:
   iiif:
   bibtex: ""
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/organisation.png
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Vk7WPkWbFVrj.json
 content:
-  markdown_content: ""
+  markdown_content: According to [(Masi 1999)](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k), the only 16th-century sources for the academy are fabrications of [Anton Francesco Doni](https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH) himself.

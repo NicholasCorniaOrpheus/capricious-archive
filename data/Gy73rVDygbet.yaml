@@ -1,0 +1,48 @@
+metadata:
+  class: Agent
+  label: Giuseppe Maria Mitelli
+  description:
+  aliases:
+  base_name: Giuseppe Maria Mitelli
+  filename: Giuseppe Maria Mitelli.md
+  id: Gy73rVDygbet
+  n_id: 308846395239952356005
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q3108083
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
+      label: human
+  gender:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8UjQ7UabobgD
+      label: male
+  work_location:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/m5jx85vV2PXo
+      label: Bologna
+  member_of:
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bw93VQrfwHMB
+      label: game designer
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LGtUC5uzAbN8
+      label: painter
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CNFHvCWXHzEW
+      label: engraver
+  related_to:
+  notable_work:
+  interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CdvzKPw8Avx4
+      label: game
+  catalog_identifier:
+    - source:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
+        label: Italian Academies Database
+      value: 5195
+  present_in_work:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Gy73rVDygbet.json
+content:
+  markdown_content: ""

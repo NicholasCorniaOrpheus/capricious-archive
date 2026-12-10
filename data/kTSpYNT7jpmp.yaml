@@ -1,0 +1,60 @@
+metadata:
+  class: MusicComposition
+  label: Fede, che nel mio cor t'hai fatto un tempio (Fiesco)
+  description:
+  aliases:
+  base_name: Fede, che nel mio cor t'hai fatto un tempio (Fiesco)
+  filename: Fede, che nel mio cor t'hai fatto un tempio (Fiesco).md
+  id: kTSpYNT7jpmp
+  n_id: 875916248970332867809
+statements:
+  identifier:
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FWORK%2F100950001010101_000000098900C
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KXJH8TbUTZHm
+      label: madrigal
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
+        label: poet
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/aZnBpT3MYhcK]
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/48CK8MVg6hgV
+      label: Giulio Fiesco
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mLfBiRGCuko8
+      label: Musica nova a cinque voci di Giulio Fiesco
+  instrumentation:
+  based_on:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jxzLaQPw7579
+      label: Fede, che nel mio cor t'hai fatto un tempio
+  derivative_work:
+  text:
+    - ""
+  language:
+  subject:
+  poetic_type:
+  depicts:
+  metre:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/music_composition.png
+  local_asset_path: ./assets/music_compositions/fiesco-fede,_che_nel_mio_cor_t'hai_fatto_un_tempio
+  jpg:
+    - a_001.jpg
+    - a_002.jpg
+    - b_001.jpg
+    - b_002.jpg
+    - c_001.jpg
+    - c_002.jpg
+    - q_001.jpg
+    - q_002.jpg
+    - t_001.jpg
+    - t_002.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/kTSpYNT7jpmp.json
+content:
+  markdown_content: ""

@@ -20,7 +20,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Kq4PswoDPxtR
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LiFFXxCY6ueT
       label: Giulio Renaldi
   part_of:
     - section: Musica. Alla M. Illustre Signora Contessa D. Ismeria Alberti Sareghi. Cesare Rinaldi.
@@ -37,7 +37,7 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XnhvNmB6wXvC
       label: madrigale
   metre:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6r7ZsMDvqt7K
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RgpUuygeKhUh
       label: heptasyllable
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NtX3nd34H3Wn
       label: hendecasyllable
@@ -48,7 +48,7 @@ statements:
       label: partbook
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/P9akbwF852t3
       label: singing
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FHkhZJZzAo88
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/6BBaDBmJsxxj
       label: thousand
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/he75W4YL8aFz
       label: sigh
@@ -64,10 +64,10 @@ statements:
       Va dolce in me scherzando,
       Io scherzo e faccio in lei
       Mille mutation, mille sospiri;
-      Ella dice cantando:
+      Ella dice cantando
       La voce acuta acuti ho gli occhi miei;
-      Et io dico: in me tanto,
-      Quanto è grave l'amor, è grave il canto.
+      Et io dico in me tanto,
+      Quant'è grave l'Amor, è grave il canto.
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
   local_asset_path: ./assets/poems/canta_urania_la_parte

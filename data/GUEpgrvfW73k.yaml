@@ -1,0 +1,26 @@
+metadata:
+  class: BibliographicResource
+  label: (Masi 1999)
+  description:
+  aliases:
+    - masiCoreografieDonianeLAccademia1999
+  base_name: (Masi 1999)
+  filename: (Masi 1999).md
+  id: GUEpgrvfW73k
+  n_id: 298396884369188119941
+statements:
+  identifier:
+  described_by_source:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hFptAP5NQDkL
+      label: (Procaccioli and Romano 1999)
+  citation:
+    - "Masi, Giorgio. 1999. ‘Coreografie doniane: l’Accademia Pellegrina’. In Cinquecento capriccioso e irregolare: eresie letterarie nell’Italia del classicismo, edited by Paolo Procaccioli and Angelo Romano, 45–85. Cinquecento Studi 1. Manziana (Roma): Vecchiarelli."
+  isbn:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png
+  bibtex: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/bibtex/masiCoreografieDonianeLAccademia1999.bib
+  iiif:
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/GUEpgrvfW73k.json
+content:
+  markdown_content: ""

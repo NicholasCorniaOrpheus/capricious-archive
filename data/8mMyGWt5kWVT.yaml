@@ -11,14 +11,14 @@ statements:
       label: madrigal
   contributor:
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwQKHQGXaPrg
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
         label: composer
       value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HcGnpY9zTGoY
       label: Vittoria Aleotti
     - role:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
         label: poet
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AcGzVakLKXAM
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mZ9ZwMkAPH7q
       label: Annibale Pocaterra
   part_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MZUS3iUrUfEX
@@ -34,6 +34,8 @@ statements:
   poetic_type:
   depicts:
   metre:
+  identifier:
+    - https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/WORK/073550000010101_000000005400C
 assets:
   local_asset_path: ./assets/music_compositions/aleotti-dicesti_anima_mia
   jpg:

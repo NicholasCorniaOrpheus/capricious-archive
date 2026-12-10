@@ -1,0 +1,71 @@
+metadata:
+  class: Book
+  label: Il piacevole e nuovo giuoco detto pela il chiu
+  description:
+  aliases:
+    - Giocco del Pelailchiu
+  base_name: Il piacevole e nuovo giuoco detto pela il chiu
+  filename: Il piacevole e nuovo giuoco detto pela il chiu.md
+  id: 88SWQ7ZPncxy
+  n_id: 126143197648435986418
+statements:
+  identifier:
+    - https://sammlung.mak.at/en/collect/collect_218926
+    - https://www.britishmuseum.org/collection/object/P_1893-0331-32
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AbMTpFX4Wu4q
+      label: (Wood 2019)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dK3CoeMSUGWp
+      label: board game
+  title:
+  inception:
+    - value: 1589
+  has_version:
+    - external_source: https://www.britishmuseum.org/collection/object/P_1893-0331-32
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/e2JCsxckr6MB
+        label: British Museum
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hbLMcBia2woA
+          label: Roma
+      publication_date: 1589
+    - permalink: https://sammlung.mak.at/en/collect/collect_218926
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dng32DMNWo6k
+        label: Museum of Applied Arts Vienna
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CPXHKVE38uLY
+        label: Angelo Salvadori
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CNFHvCWXHzEW
+        label: engraver
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SHEKSZMFpCcA
+      label: Ambrogio Brambilla
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CdvzKPw8Avx4
+      label: game
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4gDUdsQ3zgkL
+      label: parlour game
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j8F7sYkZ7VeG
+      label: fun
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NRGRu3F3dpBh
+      label: animal
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/88SWQ7ZPncxy.json
+content:
+  markdown_content: ""

@@ -1,0 +1,26 @@
+metadata:
+  class: BibliographicResource
+  label: (Pignatti 1999)
+  description:
+  aliases:
+    - pignattiInvenzioneModelliDi1999
+  base_name: (Pignatti 1999)
+  filename: (Pignatti 1999).md
+  id: PuqZe83dC98B
+  n_id: 452119641257035267020
+statements:
+  identifier:
+  described_by_source:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hFptAP5NQDkL
+      label: (Procaccioli and Romano 1999)
+  citation:
+    - "Pignatti, Franco. 1999. ‘Invenzione e modelli di scrittura nei Dialogi piacevoli di Niccolò Franco’. In Cinquecento capriccioso e irregolare: eresie letterarie nell’Italia del classicismo, edited by Paolo Procaccioli and Angelo Romano, 99–129. Cinquecento Studi 1. Manziana (Roma): Vecchiarelli."
+  isbn:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png
+  bibtex: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/bibtex/pignattiInvenzioneModelliDi1999.bib
+  iiif:
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/PuqZe83dC98B.json
+content:
+  markdown_content: ""

@@ -16,7 +16,7 @@ statements:
   inception:
     - value: 1612
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
           label: Italian Academies Database
   dissolved:
   location:
@@ -25,13 +25,18 @@ statements:
   official_website:
   catalog_identifier:
     - source:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
         label: Italian Academies Database
       value: 89
   member:
+    - reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
+          label: Italian Academies Database
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EYZsPUT7fJ7Z
+      label: Giulio Cesare Cortese
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/msaShVwusGue
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RrWtiYpwdJp2
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ax9MhV3Kc6At
           label: Italian Academies Database
       label: Giambattista Marino
   interested_in:

@@ -28,8 +28,9 @@ statements:
         label: Internet Archive
       publication_date: 1653
       place_of_publication:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/M4CDHkHzJWTe
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2ndYJApSi6Xm
           label: London
+      IIIF_manifest: https://iiif.archive.org/iiif/poemsfancies00newc/manifest.json
   contributor:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
@@ -43,6 +44,8 @@ statements:
       label: atomism
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MeCVRw88z9MS
       label: classical elements
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7SzNifkq9dZo
+      label: astronomy
   based_on:
   catalog_identifier:
   has_part:
@@ -52,7 +55,8 @@ statements:
       label: English
 assets:
   image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
-  iiif: []
+  iiif:
+    - https://iiif.archive.org/iiif/poemsfancies00newc/manifest.json
   bibtex: ""
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/GZXzGphoNVZE.json
 content:

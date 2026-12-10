@@ -11,26 +11,28 @@ statements:
   identifier:
     - http://www.wikidata.org/entity/Q15401863
   described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jJwrurFkZ3Gu
+      label: (Arriaga Flórez and Cerrato 2019)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QQEUQkpdvkV
       label: human
   gender:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UjsFswx79X7b
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5qUeD9fGUy8s
       label: female
   work_location:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4wpJmKk8WEJh
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EkKt9HTCDrcT
       label: Salerno
   member_of:
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Y9DyFsMs8dox
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iCbBt625XHTQ
       label: patron of the arts
   related_to:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/NTXVtd24wHkv
       relationship:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Y9DyFsMs8dox
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iCbBt625XHTQ
         label: patron of the arts
       reference:
-        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HEsbswC7dBW8
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ieJs49RBeEXp
           label: (Faini 2020)
       label: Ortensio Lando
   notable_work:

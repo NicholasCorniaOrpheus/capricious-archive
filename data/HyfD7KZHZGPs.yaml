@@ -27,12 +27,19 @@ statements:
   inception:
     - value: 1484
   has_version:
+    - external_source: https://books.google.it/books?id=2NFUAAAAcAAJ
+      publication_date: 1543
+      permalink: https://www.marianotomatis.it/?page=biblioteca&code=GUA1543
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
     - publication_date: 1515
       external_source: https://www.rae.es/archivo-digital/libro-del-juego-de-las-suertes
       permalink: https://www.rae.es/biblioteca/catalogo/?TITN=98013
       holding_institution:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/caeWqFd5jCJ4
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/k7rmmdcgkciX
         label: Royal Spanish Academy
+      note: Spanish translation
     - publication_date: 1484
       place_of_publication:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UprfWYGHsS7r
@@ -44,7 +51,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Bqg3oat8dyZM
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/U9xvuj9mvgrC
       label: Lorenzo Gualtieri
   subject:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mXh2Rsv82eCY
@@ -57,7 +64,7 @@ statements:
   catalog_identifier:
   has_part:
   depicts:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8AksXBHfuu7g
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jatFry598Usr
       label: Fortuna
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cYmsKViWTeP7
       label: wheel of Fortune

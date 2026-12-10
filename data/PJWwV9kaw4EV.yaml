@@ -1,0 +1,75 @@
+metadata:
+  class: Book
+  label: De incertitudine & vanitate omnium scientiarum & artium liber, lectu plane jucundus & elegans
+  description:
+  aliases:
+    - L'Agrippa Arrigo Cornelio Agrippa Della vanita delle scienze, tradotto per Lodouico Domenichi
+  base_name: De incertitudine & vanitate omnium scientiarum & artium liber, lectu plane jucundus & elegans
+  filename: De incertitudine & vanitate omnium scientiarum & artium liber, lectu plane jucundus & elegans.md
+  id: PJWwV9kaw4EV
+  n_id: 439330230785212902504
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE000550
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+      label: (Gigliucci 1999)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FoqX9WfTveaZ
+      label: treatise
+  title:
+  inception:
+    - value: 1530
+  has_version:
+    - place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      permalink: https://edit16.iccu.sbn.it/titolo/CNCE000550
+      publication_date: 1547
+    - external_source: https://books.google.be/books?id=SRA_cgAACAAJ
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AzUvH7dVAeqb
+        label: Orpheus Instituut
+      permalink: https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=4645
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KRRRxZVRjFto
+          label: Frankfurt
+      publication_date: 1693
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VWVDBDaC8szG
+        label: translator
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fXijNpAr5BvS
+      note: Italian edition 1547
+      label: Lodovico Domenichi
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dRHPyUVL26Qi
+      label: Heinrich Cornelius Agrippa
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iWMn6FHJ2W74
+      label: satire
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cJ4AZvHTtb9D
+      label: science
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bxtQcQpdXsKm
+      label: hermeticism
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WWA58LRMXKiq
+      label: philosophy
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KAkMZBpLwrNE
+      label: Latin
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  image:
+    - value: https:/raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/De incertitudine & vanitate omnium scientiarum & artium liber, lectu plane jucundus & elegans
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/PJWwV9kaw4EV.json
+content:
+  markdown_content: ""

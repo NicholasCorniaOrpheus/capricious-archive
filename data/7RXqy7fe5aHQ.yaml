@@ -1,0 +1,26 @@
+metadata:
+  class: BibliographicResource
+  label: (Gigliucci 1999)
+  description:
+  aliases:
+    - gigliucciVirtuFurtiDi1999
+  base_name: (Gigliucci 1999)
+  filename: (Gigliucci 1999).md
+  id: 7RXqy7fe5aHQ
+  n_id: 111695803369300550821
+statements:
+  identifier:
+  described_by_source:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hFptAP5NQDkL
+      label: (Procaccioli and Romano 1999)
+  citation:
+    - "Gigliucci, Roberto. 1999. ‘Virtù e furti di Lodovico Domenichi’. In Cinquecento capriccioso e irregolare: eresie letterarie nell’Italia del classicismo, edited by Paolo Procaccioli and Angelo Romano, 87–97. Cinquecento Studi 1. Manziana (Roma): Vecchiarelli."
+  isbn:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png
+  bibtex: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/bibtex/gigliucciVirtuFurtiDi1999.bib
+  iiif:
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/7RXqy7fe5aHQ.json
+content:
+  markdown_content: ""

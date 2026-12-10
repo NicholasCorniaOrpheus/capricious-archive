@@ -9,8 +9,10 @@ statements:
   identifier:
     - https://edit16.iccu.sbn.it/titolo/CNCE005545
   described_by_source:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YsewemXcuZtW
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/RSubDRs6itZ5
       label: (Chiummo 2020)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7RXqy7fe5aHQ
+      label: (Gigliucci 1999)
   instance_of:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2jTZtcMb8cpv
       label: poetry collection
@@ -22,7 +24,7 @@ statements:
     - IIIF_manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10189947/manifest
       external_source: https://www.digitale-sammlungen.de/en/view/bsb10189947
       holding_institution:
-        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/T648K9QCGaj9
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7zL92j8iLfbj
         label: Munich Digitization Center
       place_of_publication:
         - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mT3aY8t7yatb
@@ -43,9 +45,19 @@ statements:
         label: Bernardo Giunti
   contributor:
     - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmxGq9NZGSDT
+        label: editor
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fXijNpAr5BvS
+      label: Lodovico Domenichi
+    - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGRJWn5bVFvx
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DWcthWUfGQij
+      label: Giovanni della Casa
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WmJLgXwU8mvN
       label: Benedetto Varchi
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
@@ -55,7 +67,7 @@ statements:
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
         label: author
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/gkeQiSvsR3i2
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SDNPkcAxmkkG
       label: Giovanni Mauro
     - role:
         value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR

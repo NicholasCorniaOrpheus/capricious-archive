@@ -1,0 +1,28 @@
+metadata:
+  class: Concept
+  label: explorer
+  description:
+  aliases:
+    - traveller
+    - viaggiatore
+    - esploratore
+  base_name: explorer
+  filename: explorer.md
+  id: 33KFSSweRBkM
+  n_id: 21107404429712234182
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q11900058
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GukmaG54gCcS
+      label: occupation
+  subclass_of:
+  opposite_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/33KFSSweRBkM.json
+content:
+  markdown_content: ""

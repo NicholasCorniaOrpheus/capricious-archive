@@ -1,0 +1,26 @@
+metadata:
+  class: Concept
+  label: chess
+  description:
+  aliases:
+    - scacchi
+  base_name: chess
+  filename: chess.md
+  id: ZAdaEUYfvBXY
+  n_id: 642835054606376534499
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q718
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dK3CoeMSUGWp
+      label: board game
+  subclass_of:
+  opposite_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/ZAdaEUYfvBXY.json
+content:
+  markdown_content: ""

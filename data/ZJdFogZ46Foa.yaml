@@ -1,0 +1,68 @@
+metadata:
+  class: NotatedMusic
+  label: Di Bartolomeo Spontone il primo libro di madrigali a quatro voci
+  description:
+  aliases:
+  base_name: Di Bartolomeo Spontone il primo libro di madrigali a quatro voci
+  filename: Di Bartolomeo Spontone il primo libro di madrigali a quatro voci.md
+  id: ZJdFogZ46Foa
+  n_id: 645729269027444535497
+statements:
+  identifier:
+    - https://edit16.iccu.sbn.it/titolo/CNCE045784
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FBOOK%2FNV19920010
+    - https://rism.online/sources/990060497
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WoXXLHXBBLj4
+      label: partbook
+  title:
+    - Di Bartolomeo Spontone il primo libro di madrigali a quatro voci, nuouamente da lui composti et con somma diligenza stmapati [!], et corretti
+  inception:
+    - value: 1558
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE045784
+      publication_date: 1558
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Gzqem5g838fp
+        label: Girolamo Scotto
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      external_source: https://archive.org/details/RCM-G33
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GQ2cDPWxBAg5
+        label: Internet Archive
+      note:
+      IIIF_manifest: https://iiif.archive.org/iiif/RCM-G33/manifest.json
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/C35c6GjrJS4V
+      label: Bartolomeo Spontone
+  subject:
+  has_part:
+  instrumentation:
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZBrLJpP5FjjZ
+      label: bassus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i2Vc3fuEVrm5
+      label: tenor
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SQnmLDT4awGE
+      label: altus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGKBYyihrFYQ
+      label: cantus
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/notated_music.png
+  iiif:
+    - https://iiif.archive.org/iiif/RCM-G33/manifest.json
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/ZJdFogZ46Foa.json
+content:
+  markdown_content: ""

@@ -21,7 +21,7 @@ statements:
       label: Vittoria Colonna
   part_of:
     - pages: 37
-      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/PagyXFKr5PvT
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kdFMmdTS6b2C
       volume: 1
       section: Vittoria Colonna.
       label: Componimenti poetici delle piu' illustri rimatrici d'ogni secolo
@@ -30,10 +30,10 @@ statements:
   subject:
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KuorvRGvXbTz
       label: metaphor
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YqV7mj8DFjX4
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ddAjDYDQ8Ean
       label: longing
   poetic_type:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/o3hHdDx7u4u2
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJ46mYz7ym9T
       label: sonnet
   metre:
   depicts:
@@ -43,7 +43,7 @@ statements:
       label: celestial body
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YStEQL5Rsman
       label: Moon
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/d2QjJCcEtkiC
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7UunU9xXkJVy
       label: light beam
     - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/KvTzic2hAwWg
       label: tree

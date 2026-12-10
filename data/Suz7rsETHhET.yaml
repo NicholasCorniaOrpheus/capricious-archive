@@ -1,0 +1,25 @@
+metadata:
+  class: Concept
+  label: correspondent
+  description:
+  aliases:
+  base_name: correspondent
+  filename: correspondent.md
+  id: Suz7rsETHhET
+  n_id: 514081631875708448017
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q3589290
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GukmaG54gCcS
+      label: occupation
+  subclass_of:
+  opposite_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/Suz7rsETHhET.json
+content:
+  markdown_content: ""

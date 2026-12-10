@@ -1,0 +1,61 @@
+metadata:
+  class: Book
+  label: Filosofia cortesana de Alonso de Barros
+  description:
+  aliases:
+  base_name: Filosofia cortesana de Alonso de Barros
+  filename: Filosofia cortesana de Alonso de Barros.md
+  id: gDRi4uNndeaD
+  n_id: 788297109044329264247
+statements:
+  identifier:
+    - https://www.britishmuseum.org/collection/object/P_1869-0410-2463-
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/AbMTpFX4Wu4q
+      label: (Wood 2019)
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/9kDFbrZ7orjZ
+      label: (Seville 2019)
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dK3CoeMSUGWp
+      label: board game
+  title:
+  inception:
+    - value: 1588
+  has_version:
+    - holding_institution:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/e2JCsxckr6MB
+        label: British Museum
+      publication_date: 1588
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eH2budyD4Hik
+        label: Mario Cartaro
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/noxgdEZ8TnkL
+          label: Napoli
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/45GxxTE4Mkwf
+      label: Alonso de Barros
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CdvzKPw8Avx4
+      label: game
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/c5v9viUaMzrT
+      label: serio ludere
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4gDUdsQ3zgkL
+      label: parlour game
+  based_on:
+  catalog_identifier:
+  has_part:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZZAity59AVGM
+      label: Spanish
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  iiif: []
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/gDRi4uNndeaD.json
+content:
+  markdown_content: ""

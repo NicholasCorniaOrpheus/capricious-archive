@@ -15,11 +15,16 @@ statements:
   work_location:
   member_of:
   occupation:
-    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3pU843Lma47u
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/DZKAs4KqUG7k
       label: poet
   related_to:
   notable_work:
   interested_in:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8Y6NAvRmdtq6
+      reference:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/R7PXynTaNKEo
+          label: Contra l'alchimia, e gli alchimisti palinodia dell'Argonautica di Angelo Ingegneri
+      label: alchemy
   catalog_identifier:
   present_in_work:
   identifier:

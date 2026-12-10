@@ -1,0 +1,61 @@
+metadata:
+  class: NotatedMusic
+  base_name: Di Giovanni Tommaso Cimello Libro Primo de Canti a quattro voci
+  filename: Di Giovanni Tommaso Cimello Libro Primo de Canti a quattro voci.md
+  label: Di Giovanni Tommaso Cimello Libro Primo de Canti a quattro voci
+  id: X6ukeBUxuNRS
+  n_id: 600217905509593399425
+statements:
+  identifier:
+    - https://rism.online/sources/990009930
+    - https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FBOOK%2FNV05060010
+    - https://edit16.iccu.sbn.it/titolo/CNCE044025
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/krJNW7CuZmu4
+      label: RePIM
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WoXXLHXBBLj4
+      label: partbook
+  title:
+    - Di Giovanthom. Cimello Libro Primo de Canti a quatro voci sopra Madriali & altre rime con li nomi delli loro authori volgari & con le piu necessarie osservanze instromentali e piu convenevoli avvertenze de toni accio si possano anchora sonare & cantare insieme
+  inception:
+    - value: 1548
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE044025
+      publication_date: 1548
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/edLFhkc6mVw6
+          label: Venezia
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iL2SEMjtH5ui
+        label: Antonio Gardano
+      external_source: http://www.bibliotecamusica.it/cmbm/viewschedatwbca.asp?path=/cmbm/images/ripro/gaspari/_S/S006/
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HgaJFMird2sb
+        label: composer
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/98tGU4ZvrVPh
+      label: Giovanni Tommaso Cimello
+  subject:
+  has_part:
+  instrumentation:
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZBrLJpP5FjjZ
+      label: bassus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i2Vc3fuEVrm5
+      label: tenor
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SQnmLDT4awGE
+      label: altus
+    - quantity: 1
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGKBYyihrFYQ
+      label: cantus
+  based_on:
+assets:
+  iiif: []
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/notated_music.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/X6ukeBUxuNRS.json
+content:
+  markdown_content: ""

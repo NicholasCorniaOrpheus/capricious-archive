@@ -1,0 +1,66 @@
+metadata:
+  class: PoeticWork
+  label: Just like unto a Nest of Boxes round
+  description:
+  aliases:
+  base_name: Just like unto a Nest of Boxes round
+  filename: Just like unto a Nest of Boxes round.md
+  id: cPDu2Q5AdiBX
+  n_id: 709298846048989869383
+statements:
+  identifier:
+  described_by_source:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/jAqiUUC7GsgE
+      label: poem
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i88YWS299EAB
+      label: Margaret Cavendish
+  part_of:
+    - section: Of many Worlds in this World.
+      pages: 44
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GZXzGphoNVZE
+      label: Poems, and fancies written by the Right Honourable, the Lady Margaret Newcastle
+  based_on:
+  derivative_work:
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/cJ4AZvHTtb9D
+      label: science
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/WWA58LRMXKiq
+      label: philosophy
+  poetic_type:
+  metre:
+  depicts:
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Pkoygy4mPEmk
+      label: English
+  text:
+    - |-
+      JUST like unto a Nest of Boxes round,
+      Degrees of sizes within each Boxe are found.
+      So in this World, may many Worlds more be,
+      Thinner, and lesse, and Iesse still by degree;
+      Although they are not subject to our Sense,
+      A World may be no bigger then two-pence .
+      Nature is curious, and such works may make.
+      That our dull Sense can never finde, but scape.
+      For Creatures, small as Atomes, may be there,
+      If every Atom a Creatures Figure beare.
+      If foure Atomes a World can make, then see,
+      What severall Worlds might in an Eare-ring bee. 
+      For Millions of these Atomes may bee in 
+      The Head of one small, little, single Pin.
+      And if thus small, then Ladies well may weare
+      A World of Worlds , as Pendents in each Eare.
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png
+  local_asset_path: ./assets/poems/just_like_unto_a_nest_of_boxes_round
+  jpg:
+    - 001.jpg
+    - 002.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/cPDu2Q5AdiBX.json
+content:
+  markdown_content: ""

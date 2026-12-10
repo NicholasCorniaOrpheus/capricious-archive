@@ -1,0 +1,63 @@
+metadata:
+  class: Book
+  base_name: La terza, et ultima parte de ragionamenti. Ne la quale si contengono due ragionamenti, cioè de le corti, e del giuoco, cosa morale, e bella
+  filename: La terza, et ultima parte de ragionamenti. Ne la quale si contengono due ragionamenti, cioè de le corti, e del giuoco, cosa morale, e bella.md
+  label: La terza, et ultima parte de ragionamenti. Ne la quale si contengono due ragionamenti, cioè de le corti, e del giuoco, cosa morale, e bella
+  id: esFPioMjnmiL
+  n_id: 760717018159760948457
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FoqX9WfTveaZ
+      label: treatise
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/3FmSxcCP5CUS
+      label: dialogue
+  title:
+    - La terza, et vltima parte de ragionamenti. Ne la quale si contengono due ragionamenti, cioè de le corti, e del giuoco, cosa morale, e bella
+  inception:
+    - value: 1589
+  has_version:
+    - permalink: https://edit16.iccu.sbn.it/titolo/CNCE002487
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2ndYJApSi6Xm
+          label: London
+      publication_date: 1589
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eGgQo4mmUacQ
+        label: Giovanni Andrea del Melagrano
+      external_source: https://books.google.it/books?id=SkX-scnGkEcC
+  contributor:
+    - role:
+        value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FEP2RHUGTuJR
+        label: author
+      value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr
+      label: Pietro Aretino
+  subject:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iWMn6FHJ2W74
+      label: satire
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5kTufm84drrw
+      label: salon
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iCbBt625XHTQ
+      label: patron of the arts
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/4gDUdsQ3zgkL
+      label: parlour game
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/CdvzKPw8Avx4
+      label: game
+  based_on:
+    -
+  catalog_identifier:
+  has_part:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mNeJmhaht3Lt
+      label: Ragionamento nel quale m. Pietro Aretino figura quattro suoi amici, che favellano de le corti del mondo, e di quella del cielo
+  depicts:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iPLXcCySMyFE
+      label: Giovanni Giustiniani
+  language:
+    - value: https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Rpi7M9nmjho7
+      label: Italian
+assets:
+  iiif: []
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/graph/esFPioMjnmiL.json
+content:
+  markdown_content: ""
